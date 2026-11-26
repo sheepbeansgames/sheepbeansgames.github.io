@@ -24,19 +24,19 @@ const newsData = {
                 questions: [
                     {
                         q: "換手機資料會不見嗎？",
-                        a: "資料先存在這支手機。Pro 登入後可開啟個人空間同步，換手機用同一個帳號登入就能接續。家庭空間只要家人在同一個家庭裡，各人的手機都會一起更新。沒開同步、也沒用家庭的話，資料只在這支手機上。"
+                        a: "資料先存在這支手機。Lite 以上可用檔案匯出、匯入轉移資料。Plus 和 Pro 登入後也可開啟個人空間同步，換手機用同一個帳號登入即可接續。家庭空間會在同一家庭的成員裝置間更新。沒使用檔案轉移、個人同步或家庭空間時，資料只在這支手機上。"
                     },
                     {
                         q: "為什麼我找不到登入或同步的選項？",
-                        a: "個人空間同步是 Pro 功能，登入後可在設定裡開啟。免費版的個人資料只存在這支手機。加入家人建立的家庭不需要 Pro，登入後就能一起記；建立家庭則與 Pro 方案有關。"
+                        a: "登入 Apple 或 Google 帳號後，Plus 和 Pro 都可在設定開啟個人空間同步。Lite 以上也能用檔案匯出、匯入把資料帶到新手機。加入別人建立的家庭不需要付費方案；建立家庭則需要 Pro，或 Plus 加購年繳家庭方案。"
                     },
                     {
                         q: "可以跟家人一起記嗎？",
-                        a: "可以。建立家庭、把家人邀請進來，物品、庫存和該換的日子會一起更新。誰補了貨、誰換了東西會留在家庭動態。建立家庭需要 Pro，被邀請的家人不用。"
+                        a: "可以。建立家庭後邀請家人加入，物品、庫存和該換的日子會一起更新，補貨與更換紀錄也會留在家庭動態。建立家庭需要 Pro，或 Plus 加購年繳家庭方案；受邀加入的人不需要付費方案。"
                     },
                     {
                         q: "你們看得到我記錄的物品內容嗎？",
-                        a: "看不到。物品名稱、照片、備註不會進我們的匿名統計。沒開同步、也沒用家庭時，這些內容只在你的手機裡。你開啟個人同步或使用家庭後，內容會存到雲端，只為了讓你自己或家人接續使用。"
+                        a: "物品名稱、照片和備註不會放進匿名統計。開啟個人同步或使用家庭時，相關內容會存到雲端，供你或家人接續使用。即使沒有開同步或使用家庭，只有在你同意並開始使用 AI 照片辨識時，所選照片才會傳送至 Cloudflare 處理。"
                     }
                 ]
             },
@@ -53,12 +53,12 @@ const newsData = {
                 category: "購買與方案",
                 questions: [
                     {
-                        q: "免費版和 Pro 差在哪？",
-                        a: "免費版可以使用核心功能，但物品數量、存放位置、分類等都有數量限制。Pro 解鎖這些上限，並可開啟個人空間同步，換手機也能把個人資料帶著走。建立家庭也需要 Pro；加入家人的家庭則不用。"
+                        q: "各方案在換手機和同步上有什麼差異？",
+                        a: "免費版可以使用核心功能，但物品數量、存放位置、分類等都有數量限制。Lite 以上可用檔案匯出、匯入換手機；Plus 和 Pro 登入後可開啟個人空間同步。建立家庭需要 Pro，或 Plus 加購年繳家庭方案；加入別人建立的家庭不需要付費方案。"
                     },
                     {
-                        q: "換手機後 Pro 資格怎麼拿回來？",
-                        a: "用購買時的同一個 Apple ID／Google 帳號登入商店，到 App 設定裡點「恢復購買」即可，不需要重新付費。"
+                        q: "換手機後怎麼恢復購買的方案？",
+                        a: "用購買時的同一個 Apple ID／Google 帳號登入商店，再到 App 設定點「恢復購買」，即可恢復商店核發的方案權益，不必重新付費。這不會帶回物品資料。換機請使用個人同步或檔案匯出、匯入。"
                     }
                 ]
             }
@@ -241,19 +241,19 @@ const newsData = {
                 questions: [
                     {
                         q: "Will I lose my data when I switch phones?",
-                        a: "Your data starts on this phone. With Pro, sign in and turn on Personal Space sync — then sign in with the same account on the new phone to keep going. Family spaces stay in sync for everyone in the family. If sync is off and you are not in a family, the data stays only on this phone."
+                        a: "Your data starts on this phone. Lite and above can move it with file export and import. Plus and Pro users can also sign in and turn on Personal Space sync, then sign in with the same account on the new phone. Family spaces stay in sync for everyone in the family. Without file transfer, personal sync, or a family space, data stays only on this phone."
                     },
                     {
                         q: "Why can't I find sign-in or sync?",
-                        a: "Personal Space sync is a Pro feature. After you sign in, you can turn it on in Settings. On the free plan, personal data stays on this phone. Joining a family someone else created does not require Pro — sign in and you can record together; creating a family is tied to the Pro plan."
+                        a: "After signing in with Apple or Google, Plus and Pro users can turn on Personal Space sync in Settings. Lite and above can transfer data to a new phone with file export and import. You do not need a paid plan to join a family someone else created. Creating a family requires Pro or Plus with the annual family add-on."
                     },
                     {
                         q: "Can we keep track together as a family?",
-                        a: "Yes. Create a family, invite people in, and items, stock, and due dates stay updated together. Who restocked and who replaced something is kept in Family Activity. Creating a family requires Pro; invited members do not."
+                        a: "Yes. Create a family and invite people in to keep items, stock, and due dates updated together. Restocking and replacement activity is recorded too. Creating a family requires Pro or Plus with the annual family add-on. Invited members do not need a paid plan."
                     },
                     {
                         q: "Can you see what I record in the app?",
-                        a: "No. Item names, photos, and notes are not included in our anonymous statistics. If sync is off and you are not using a family, that content stays on your phone. If you turn on personal sync or use a family, it is stored in the cloud only so you or your family can keep using it."
+                        a: "Item names, photos, and notes are not included in anonymous statistics. When you turn on personal sync or use a family, related content is stored in the cloud so you or your family can keep using it. Even with sync off and no family, the photo you select is sent to Cloudflare only when you consent to and start AI photo recognition."
                     }
                 ]
             },
@@ -270,12 +270,12 @@ const newsData = {
                 category: "Purchases & Plans",
                 questions: [
                     {
-                        q: "What's the difference between Free and Pro?",
-                        a: "The free plan covers the core features, with limits on the number of items, storage locations, categories, and so on. Pro lifts those limits and lets you turn on Personal Space sync so your personal data can follow you to another phone. Creating a family also requires Pro; joining a family does not."
+                        q: "How do the plans differ for moving data and syncing?",
+                        a: "The free plan covers core features, with limits on items, storage locations, categories, and more. Lite and above can transfer data to a new phone with file export and import. Plus and Pro users can sign in and turn on Personal Space sync. Creating a family requires Pro or Plus with the annual family add-on. Joining a family someone else created does not require a paid plan."
                     },
                     {
-                        q: "How do I get Pro back on a new phone?",
-                        a: "Sign in to the store with the same Apple ID / Google account you purchased with, then tap \"Restore Purchases\" in the app's settings. No need to pay again."
+                        q: "How do I restore my purchased plan on a new phone?",
+                        a: "Sign in to the store with the same Apple ID / Google account used for purchase, then tap \"Restore Purchases\" in the app's settings to restore the plan entitlement. This does not restore item data. Use Personal Space sync or file export and import to move it. You do not need to pay again."
                     }
                 ]
             }
@@ -458,19 +458,19 @@ const newsData = {
                 questions: [
                     {
                         q: "機種変更でデータは消えますか？",
-                        a: "データはこの端末にあります。Proでログインして個人スペース同期をオンにすれば、新しい端末で同じアカウントにログインして続けられます。家族スペースは、同じ家族に入っている端末どうしで更新されます。同期がオフで家族も使っていなければ、データはこの端末だけに残ります。"
+                        a: "データはまずこの端末に保存されます。Lite以上はファイルのエクスポートとインポートでデータを移せます。PlusとProはログインして個人スペース同期をオンにし、新しい端末で同じアカウントにログインして続けることもできます。家族スペースは同じ家族のメンバー間で同期されます。ファイル移行、個人同期、家族スペースを使わない場合、データはこの端末だけに残ります。"
                     },
                     {
                         q: "ログインや同期の項目が見つかりません",
-                        a: "個人スペース同期はProの機能です。ログイン後、設定からオンにできます。無料版の個人データはこの端末だけにあります。家族が作った家族への参加に Pro は不要で、ログインすれば一緒に記録できます。家族の作成は Pro プランに関係します。"
+                        a: "AppleまたはGoogleアカウントでログインすると、PlusとProは設定から個人スペース同期をオンにできます。Lite以上はファイルのエクスポートとインポートで新しい端末へデータを移せます。他の人が作った家族への参加に有料プランは不要です。家族の作成にはPro、または年払いの家族追加を購入したPlusが必要です。"
                     },
                     {
                         q: "家族で一緒に記録できますか？",
-                        a: "できます。家族を作って招けば、アイテム、在庫、替えどきが一緒に更新されます。誰が補充したか、誰が替えたかは家族の動きに残ります。家族の作成には Pro が必要で、招待された家族には不要です。"
+                        a: "できます。家族を作って招待すると、アイテム、在庫、替えどきが一緒に更新され、補充や交換の記録も残ります。家族の作成にはPro、または年払いの家族追加を購入したPlusが必要です。招待された人に有料プランは不要です。"
                     },
                     {
                         q: "記録した内容は運営側から見えますか？",
-                        a: "見えません。アイテム名、写真、メモは匿名の統計に含まれません。同期がオフで家族も使っていなければ、その内容はこの端末だけにあります。個人同期をオンにするか家族を使うと、クラウドに保存されるのは、あなたや家族が続けて使うためです。"
+                        a: "アイテム名、写真、メモは匿名統計に含まれません。個人同期や家族スペースを使うと、あなたや家族が引き続き利用できるよう、関連する内容がクラウドに保存されます。同期をオフにし、家族を使っていない場合でも、AI写真認識に同意したうえで実際に開始した場合に限り、選択した写真が処理のためCloudflareに送信されます。"
                     }
                 ]
             },
@@ -487,12 +487,12 @@ const newsData = {
                 category: "購入とプラン",
                 questions: [
                     {
-                        q: "無料版とProの違いは？",
-                        a: "無料版でも主要機能は使えますが、アイテム数・保管場所・カテゴリなどに数の上限があります。Proでは上限が解除され、個人スペース同期をオンにして端末を変えても個人データを引き継げます。家族の作成にも Pro が必要ですが、家族への参加には不要です。"
+                        q: "プランごとのデータ移行と同期の違いは？",
+                        a: "無料版でも主要機能を使えますが、アイテム数・保管場所・カテゴリなどに上限があります。Lite以上はファイルのエクスポートとインポートで端末を変更でき、PlusとProはログイン後に個人スペース同期を利用できます。家族の作成にはPro、または年払いの家族追加を購入したPlusが必要です。他の人が作った家族への参加に有料プランは不要です。"
                     },
                     {
-                        q: "機種変更後にProを引き継ぐには？",
-                        a: "購入時と同じApple ID／Googleアカウントでストアにログインし、アプリの設定で「購入の復元」をタップしてください。再購入は不要です。"
+                        q: "機種変更後、購入したプランを復元するには？",
+                        a: "購入時と同じApple ID／Googleアカウントでストアにログインし、アプリの設定で「購入の復元」をタップすると、購入したプランの権利を復元できます。アイテムデータは復元されないため、個人スペース同期またはファイルのエクスポートとインポートをご利用ください。再購入は不要です。"
                     }
                 ]
             }
@@ -675,19 +675,19 @@ const newsData = {
                 questions: [
                     {
                         q: "휴대폰을 바꾸면 데이터가 사라지나요?",
-                        a: "데이터는 먼저 이 휴대폰에 있습니다. Pro로 로그인한 뒤 개인 공간 동기화를 켜면, 새 휴대폰에서 같은 계정으로 로그인해 이어서 쓸 수 있습니다. 가족 공간은 같은 가족에 속한 휴대폰끼리 함께 갱신됩니다. 동기화를 끄고 가족도 쓰지 않으면 데이터는 이 휴대폰에만 남습니다."
+                        a: "데이터는 먼저 이 휴대폰에 저장됩니다. Lite 이상은 파일 내보내기와 가져오기로 데이터를 옮길 수 있습니다. Plus와 Pro는 로그인 후 개인 공간 동기화를 켜고 새 휴대폰에서 같은 계정으로 로그인해 이어서 사용할 수도 있습니다. 가족 공간은 같은 가족 구성원 사이에서 동기화됩니다. 파일 이전, 개인 동기화, 가족 공간을 사용하지 않으면 데이터는 이 휴대폰에만 남습니다."
                     },
                     {
                         q: "로그인이나 동기화 메뉴가 보이지 않아요",
-                        a: "개인 공간 동기화는 Pro 기능입니다. 로그인한 뒤 설정에서 켤 수 있습니다. 무료 버전의 개인 데이터는 이 휴대폰에만 있습니다. 가족이 만든 가족에 참여하는 데는 Pro가 필요하지 않으며, 로그인하면 함께 기록할 수 있습니다. 가족 만들기는 Pro 요금제와 관련이 있습니다."
+                        a: "Apple 또는 Google 계정으로 로그인하면 Plus와 Pro는 설정에서 개인 공간 동기화를 켤 수 있습니다. Lite 이상은 파일 내보내기와 가져오기로 새 휴대폰에 데이터를 옮길 수 있습니다. 다른 사람이 만든 가족에 참여하는 데 유료 요금제는 필요하지 않습니다. 가족을 만들려면 Pro 또는 연간 가족 추가 기능을 구매한 Plus가 필요합니다."
                     },
                     {
                         q: "가족이 함께 기록할 수 있나요?",
-                        a: "가능합니다. 가족을 만들고 초대하면 물건, 재고, 교체 시기가 함께 갱신됩니다. 누가 보충했는지, 누가 교체했는지는 가족 활동에 남습니다. 가족 만들기에는 Pro가 필요하지만 초대받은 가족은 필요하지 않습니다."
+                        a: "가능합니다. 가족을 만들고 초대하면 물건, 재고, 교체 시기가 함께 갱신되고 보충 및 교체 기록도 남습니다. 가족을 만들려면 Pro 또는 연간 가족 추가 기능을 구매한 Plus가 필요합니다. 초대받은 사람은 유료 요금제가 없어도 됩니다."
                     },
                     {
                         q: "제가 기록한 내용을 운영진이 볼 수 있나요?",
-                        a: "볼 수 없습니다. 물건 이름, 사진, 메모는 익명 통계에 들어가지 않습니다. 동기화를 끄고 가족도 쓰지 않으면 그 내용은 휴대폰에만 있습니다. 개인 동기화를 켜거나 가족을 쓰면 클라우드에 저장되는 것은, 본인이나 가족이 이어서 쓰기 위해서입니다."
+                        a: "물건 이름, 사진, 메모는 익명 통계에 포함되지 않습니다. 개인 동기화나 가족 공간을 사용하면 본인이나 가족이 계속 이용할 수 있도록 관련 내용이 클라우드에 저장됩니다. 동기화를 끄고 가족을 사용하지 않더라도 AI 사진 인식에 동의하고 실제로 시작한 경우에만 선택한 사진이 처리를 위해 Cloudflare로 전송됩니다."
                     }
                 ]
             },
@@ -704,12 +704,12 @@ const newsData = {
                 category: "구매 및 요금제",
                 questions: [
                     {
-                        q: "무료 버전과 Pro는 무엇이 다른가요?",
-                        a: "무료 버전에서도 핵심 기능을 사용할 수 있지만 물품 수, 보관 위치, 카테고리 등에 수량 제한이 있습니다. Pro에서는 이런 제한이 해제되고, 개인 공간 동기화를 켜서 휴대폰을 바꿔도 개인 데이터를 이어서 쓸 수 있습니다. 가족 만들기에도 Pro가 필요하지만 가족에 참여하는 데는 필요하지 않습니다."
+                        q: "요금제별 데이터 이전과 동기화는 어떻게 다른가요?",
+                        a: "무료 버전에서도 핵심 기능을 사용할 수 있지만 물품 수, 보관 위치, 카테고리 등에 제한이 있습니다. Lite 이상은 파일 내보내기와 가져오기로 새 휴대폰에 데이터를 옮길 수 있고, Plus와 Pro는 로그인 후 개인 공간 동기화를 사용할 수 있습니다. 가족을 만들려면 Pro 또는 연간 가족 추가 기능을 구매한 Plus가 필요합니다. 다른 사람이 만든 가족에 참여하는 데 유료 요금제는 필요하지 않습니다."
                     },
                     {
-                        q: "휴대폰을 바꾼 후 Pro를 어떻게 복원하나요?",
-                        a: "구매할 때 사용한 것과 같은 Apple ID/Google 계정으로 스토어에 로그인한 뒤, 앱 설정에서 '구매 복원'을 누르세요. 다시 결제할 필요가 없습니다."
+                        q: "새 휴대폰에서 구매한 요금제를 어떻게 복원하나요?",
+                        a: "구매할 때 사용한 것과 같은 Apple ID/Google 계정으로 스토어에 로그인한 뒤 앱 설정에서 '구매 복원'을 누르면 구매한 요금제 권한을 복원할 수 있습니다. 물품 데이터는 복원되지 않으므로 개인 공간 동기화 또는 파일 내보내기와 가져오기를 이용해 주세요. 다시 결제할 필요는 없습니다."
                     }
                 ]
             }
