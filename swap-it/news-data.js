@@ -65,6 +65,14 @@ const newsData = {
         ],
         announcements: [
             {
+                date: "2026-11-27",
+                tag: "新版本",
+                version: "2.6.0",
+                platforms: ["ios", "android"],
+                title: "💳 2.6.0：方案調整，還有 AI 拍照辨識（Beta）",
+                content: "方案做了調整，照自己的使用情境選就好。已經買過或訂閱的，權益都不變。<br><br>方案調整<br>・Lite：東西不多，自己一個人用。<br>・Plus：東西多，想在不同裝置同步。想跟家人一起用，也能加上家庭功能。<br>・Pro：想要全部功能，跟家人一起管。<br><br>新功能<br>・AI 拍照辨識（Beta）：拍一張照片，一次加好幾樣東西。實驗中，次數和效果會隨時調整。<br>・同一樣東西放不同地方：每個地方各自設定自動扣除速度。<br>・收藏冊：依期限分區，快到期的排前面。<br>・搜尋商品：在購物清單上網找商品圖，點一下就帶進來。<br>・從其他 App 分享：在購物網站按「分享」，直接加進購物清單。<br>・資料匯出與匯入：付費方案可以存成檔案，換手機再匯入。<br><br>優化<br>・物況：標題下會顯示其他空間還有幾件要處理，點一下就切過去。<br>・購物清單：建立物品時，直接建到那一列的空間。<br>・提升同步與穩定性。"
+            },
+            {
                 date: "2026-11-15",
                 tag: "新版本",
                 version: "2.5.0",
@@ -281,6 +289,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-11-27",
+                tag: "New Version",
+                version: "2.6.0",
+                platforms: ["ios", "android"],
+                title: "💳 2.6.0: Plan changes, plus AI Scan (Beta)",
+                content: "Plans have changed. Just pick the one that fits how you use the app. Anything you've already bought or subscribed to stays the same.<br><br>Plan changes<br>・Lite: a few things, just for you.<br>・Plus: lots of things, synced across your devices. Want to share with family? You can add the family feature too.<br>・Pro: every feature, managed together with your family.<br><br>New<br>・AI Scan (Beta): take one photo and add several items at once. Still experimental, so limits and quality may change.<br>・Same item in different places: set a separate auto-deduct rate for each place.<br>・Collection: grouped by deadline, items due soon come first.<br>・Product search: find product images from your shopping list and bring one in with a tap.<br>・Share from other apps: tap “Share” on a shopping site to add it to your shopping list.<br>・Export & import: paid plans can save data to a file and import it on a new phone.<br><br>Improvements<br>・Status: the header shows how many items need attention in other spaces. Tap to switch.<br>・Shopping list: new items go straight into that row's space.<br>・Improved syncing and stability."
+            },
             {
                 date: "2026-11-15",
                 tag: "New Version",
@@ -499,6 +515,14 @@ const newsData = {
         ],
         announcements: [
             {
+                date: "2026-11-27",
+                tag: "新バージョン",
+                version: "2.6.0",
+                platforms: ["ios", "android"],
+                title: "💳 2.6.0：プラン調整、AI 認識（Beta）も",
+                content: "プランを調整しました。使い方に合わせて選ぶだけです。購入済み・登録済みの内容はこれまでどおりです。<br><br>プランの調整<br>・Lite：持ち物が少なく、自分だけで使う。<br>・Plus：持ち物が多く、複数の端末で同期したい。家族と使いたいときは、家族機能も追加できます。<br>・Pro：すべての機能を使い、家族と一緒に管理したい。<br><br>新機能<br>・AI 認識（Beta）：写真 1 枚で、いくつものアイテムをまとめて追加。実験中のため、回数や精度は随時調整します。<br>・同じものを別の場所に：場所ごとに自動で減らすペースを設定できます。<br>・コレクション：期限別に分け、期限が近いものが先頭に。<br>・商品検索：買い物リストから商品画像を探し、タップで取り込み。<br>・ほかのアプリから共有：ショッピングサイトで「共有」をタップすると、買い物リストに追加。<br>・データのエクスポートとインポート：有料プランならファイルに保存して、新しいスマホでインポート。<br><br>改善<br>・ステータス：タイトルの下にほかのスペースの要対応件数を表示し、タップで切り替え。<br>・買い物リスト：作成したアイテムはその行のスペースに直接追加。<br>・同期と安定性を改善しました。"
+            },
+            {
                 date: "2026-11-15",
                 tag: "新バージョン",
                 version: "2.5.0",
@@ -715,6 +739,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-11-27",
+                tag: "새 버전",
+                version: "2.6.0",
+                platforms: ["ios", "android"],
+                title: "💳 2.6.0: 요금제 조정, AI 인식(Beta)도 함께",
+                content: "요금제를 조정했어요. 쓰는 방식에 맞게 고르기만 하면 돼요. 이미 구매했거나 구독 중인 혜택은 그대로예요.<br><br>요금제 조정<br>・Lite: 물건이 많지 않고, 혼자 쓸 때.<br>・Plus: 물건이 많고, 여러 기기에서 동기화하고 싶을 때. 가족과 함께 쓰고 싶다면 가족 기능도 추가할 수 있어요.<br>・Pro: 모든 기능을 쓰고, 가족과 함께 관리하고 싶을 때.<br><br>새 기능<br>・AI 인식(Beta): 사진 한 장으로 여러 물건을 한 번에 추가해요. 실험 중이라 횟수와 품질은 수시로 조정될 수 있어요.<br>・같은 물건을 여러 곳에: 장소마다 자동 차감 속도를 따로 설정해요.<br>・컬렉션: 기한별로 나누고, 곧 기한이 되는 물건이 맨 앞에.<br>・상품 검색: 쇼핑 목록에서 상품 이미지를 찾아 한 번 눌러 가져와요.<br>・다른 앱에서 공유: 쇼핑 사이트에서 「공유」를 누르면 쇼핑 목록에 추가돼요.<br>・데이터 내보내기와 가져오기: 유료 요금제는 파일로 저장해서 새 휴대폰에서 가져올 수 있어요.<br><br>개선<br>・현황: 제목 아래에 다른 공간에서 처리할 물건 수가 보이고, 누르면 바로 이동해요.<br>・쇼핑 목록: 만든 물건은 그 줄의 공간에 바로 추가돼요.<br>・동기화와 안정성을 개선했어요."
+            },
             {
                 date: "2026-11-15",
                 tag: "새 버전",
