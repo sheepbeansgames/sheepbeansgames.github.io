@@ -16,6 +16,22 @@ const newsData = {
                     {
                         q: "桌面小工具怎麼加？",
                         a: "iOS：長按桌面空白處，點左上角「＋」，搜尋「該換了吧」後選擇尺寸加入。<br>Android：長按桌面空白處，選「小工具」，找到「該換了吧」拖到桌面。Android 使用者請更新到 1.9.0 以上，舊版有小工具偶發消失的問題。"
+                    },
+                    {
+                        q: "這包吃完了，但我還不想拆下一包，怎麼記？",
+                        a: "如果這個物品一次只記一份，並且是按週期提醒或只做紀錄，完成時可以選「只完成」。下一包會留在備品裡，等你真的拆開時，再按「開始使用」。"
+                    },
+                    {
+                        q: "洗衣精還剩一些，我只倒了 100 mL，要怎麼記？",
+                        a: "打開洗衣精的物品頁，點「補充」，填入這次倒進去的 100 mL。手上有好幾組備品時，也可以選這次先用哪一組。"
+                    },
+                    {
+                        q: "家裡和公司各放一瓶葉黃素，吃的速度不一樣，怎麼記？",
+                        a: "在同一個物品裡用「新地方」把兩瓶分開記。切到要設定的地方，點自動扣除設定，再選「這裡另外設」。例如公司每 7 天扣 5 顆，家裡每 7 天扣 2 顆。"
+                    },
+                    {
+                        q: "我要新增日用品，每次都要重選分類嗎？",
+                        a: "先切到收藏冊或庫存的「日用品」分頁，再按「＋」手動新增。表單會先幫你選好「日用品」，有需要也可以在儲存前改分類。"
                     }
                 ]
             },
@@ -241,6 +257,22 @@ const newsData = {
                     {
                         q: "How do I add the home screen widget?",
                         a: "iOS: long-press an empty spot on the home screen, tap \"+\" in the top corner, search for \"Swap It.\" and pick a size.<br>Android: long-press the home screen, choose Widgets, and drag \"Swap It.\" onto the screen. On Android, please update to 1.9.0 or later — older versions had an issue where the widget could disappear."
+                    },
+                    {
+                        q: "I finished this pack, but I'm not ready to open the next one. How do I log that?",
+                        a: "If you track one pack at a time and use cycle reminders or just keep a record, choose “Finish only” when you're done. Your next pack stays in stock. Tap “Start using” when you actually open it."
+                    },
+                    {
+                        q: "There's still some laundry detergent left. How do I log a 100 mL top-up?",
+                        a: "Open the detergent's item page, tap “Refill,” and enter the 100 mL you added. If you have several batches in stock, you can choose which one to use first."
+                    },
+                    {
+                        q: "I keep a bottle of lutein at home and another at work. Can I track them at different rates?",
+                        a: "Use “New place” on the same item to track the two bottles separately. Switch to the place you want to adjust, tap its auto-deduction setting, then choose “Set separately here.” For example, deduct 5 capsules every 7 days at work and 2 every 7 days at home."
+                    },
+                    {
+                        q: "Do I have to pick a category every time I add a household item?",
+                        a: "Open the Household Items category in Collection or Inventory, then tap “+” to add the item manually. The form will have Household Items selected. You can change it before saving."
                     }
                 ]
             },
@@ -466,6 +498,22 @@ const newsData = {
                     {
                         q: "ホーム画面ウィジェットの追加方法は？",
                         a: "iOS：ホーム画面を長押し→左上の「＋」→「Swap It.」を検索してサイズを選択。<br>Android：ホーム画面を長押し→ウィジェット→「Swap It.」をドラッグ。Androidは1.9.0以降への更新をお願いします（旧バージョンにはウィジェットが消えることがある問題がありました）。"
+                    },
+                    {
+                        q: "1袋使い切ったけど、次の袋はまだ開けたくない。どう記録する？",
+                        a: "1つずつ使うアイテムで、交換サイクルを設定している場合や記録だけをしている場合は、使い切ったときに「完了のみ」を選べます。次の袋はストックに残るので、実際に開けたときに「使用開始」をタップしてください。"
+                    },
+                    {
+                        q: "洗濯洗剤がまだ残っていて、100 mLだけ足したときはどう記録する？",
+                        a: "洗濯洗剤の詳細画面を開き、「補充」をタップして、今回足した100 mLを入力します。ストックが複数のロットに分かれている場合は、どのロットから先に使うかも選べます。"
+                    },
+                    {
+                        q: "自宅と職場にルテインを1本ずつ置いていて、減るペースが違うときはどう記録する？",
+                        a: "同じアイテムで「別の場所」を使い、2本を分けて記録します。設定したい場所に切り替え、自動差し引きの設定をタップして「ここだけ別に設定」を選びます。たとえば、職場では7日ごとに5粒、自宅では7日ごとに2粒と設定できます。"
+                    },
+                    {
+                        q: "日用品を追加するたびに、カテゴリを選び直す必要はある？",
+                        a: "コレクションまたは在庫で「日用品」カテゴリを開き、「＋」をタップして手動で追加します。入力画面では「日用品」が選ばれた状態で、保存前に別のカテゴリに変えることもできます。"
                     }
                 ]
             },
@@ -691,6 +739,22 @@ const newsData = {
                     {
                         q: "홈 화면 위젯은 어떻게 추가하나요?",
                         a: "iOS: 홈 화면을 길게 누르고 왼쪽 위 '+'를 눌러 'Swap It.'을 검색한 뒤 크기를 선택하세요.<br>Android: 홈 화면을 길게 누르고 '위젯'에서 'Swap It.'을 끌어다 놓으세요. Android는 1.9.0 이상으로 업데이트해 주세요(이전 버전에는 위젯이 사라지는 문제가 있었습니다)."
+                    },
+                    {
+                        q: "한 팩을 다 썼는데 다음 팩은 아직 뜯고 싶지 않아요. 어떻게 기록하나요?",
+                        a: "한 번에 하나씩 쓰는 물품을 주기에 맞춰 알림 받거나 기록만 하는 경우, 다 썼을 때 ‘완료만 하기’를 선택할 수 있어요. 다음 팩은 재고에 남으니 실제로 뜯을 때 ‘사용 시작’을 누르세요."
+                    },
+                    {
+                        q: "세탁 세제가 아직 남아서 100 mL만 채웠어요. 어떻게 기록하나요?",
+                        a: "세탁 세제 상세 화면에서 ‘보충’을 누르고 이번에 채운 양인 100 mL를 입력하세요. 재고가 여러 묶음으로 나뉘어 있으면 어느 묶음에서 먼저 꺼낼지도 선택할 수 있어요."
+                    },
+                    {
+                        q: "집과 회사에 루테인을 한 통씩 두고 먹는 속도가 다른데, 어떻게 기록하나요?",
+                        a: "같은 물품에서 ‘새 장소’를 눌러 두 통을 따로 기록하세요. 설정할 장소로 전환한 뒤 자동 차감 설정을 눌러 ‘여기만 따로 설정’을 선택하세요. 예를 들어 회사에서는 7일마다 5알, 집에서는 7일마다 2알씩 차감할 수 있어요."
+                    },
+                    {
+                        q: "생활용품을 추가할 때마다 카테고리를 다시 골라야 하나요?",
+                        a: "컬렉션이나 재고에서 ‘생활용품’ 카테고리로 이동한 뒤 ‘＋’를 눌러 직접 추가하세요. 입력 화면에 ‘생활용품’이 미리 선택되며, 저장하기 전에 다른 카테고리로 바꿀 수도 있어요."
                     }
                 ]
             },
