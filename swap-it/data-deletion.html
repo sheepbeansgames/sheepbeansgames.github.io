@@ -5,10 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>資料刪除要求 — 該換了吧 | Swap It.</title>
     <meta name="description" content="了解如何要求刪除與「該換了吧」相關的使用者資料。">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://sheepbeansgames.cc/swap-it/data-deletion">
+    <link rel="alternate" hreflang="zh-Hant" href="https://sheepbeansgames.cc/swap-it/data-deletion">
+    <link rel="alternate" hreflang="en" href="https://sheepbeansgames.cc/swap-it/data-deletion?lang=en">
+    <link rel="alternate" hreflang="ja" href="https://sheepbeansgames.cc/swap-it/data-deletion?lang=ja">
+    <link rel="alternate" hreflang="ko" href="https://sheepbeansgames.cc/swap-it/data-deletion?lang=ko">
+    <link rel="alternate" hreflang="x-default" href="https://sheepbeansgames.cc/swap-it/data-deletion">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="icon" type="image/png" href="assets/icon/icon.png">
     <style>
         :root {
@@ -358,11 +364,15 @@
 
             .toc { position: static; grid-template-columns: 1fr; }
             .highlights { grid-template-columns: 1fr; padding-bottom: 42px; }
-            .nav-back span { display: none; }
+            .nav-back { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
             .page-hero { padding: 54px 0 34px; }
             .page-hero h1 { font-size: clamp(42px, 13vw, 60px); }
             .policy-block { padding: 22px; border-radius: 20px; }
             .footer-inner { align-items: flex-start; flex-direction: column; }
+        }
+
+        @media (max-width: 440px) {
+            .logo span { display: none; }
         }
     </style>
 </head>
@@ -370,7 +380,7 @@
     <nav class="site-nav">
         <div class="wrap nav-inner">
             <a href="index.html" class="logo" aria-label="該換了吧 首頁">
-                <img src="assets/icon/icon.png" alt="">
+                <img src="assets/web/icon-128.webp" alt="" width="42" height="42" decoding="async">
                 <span data-lang="zh">該換了吧</span><span data-lang="en">Swap It.</span><span data-lang="ja">Swap It.</span><span data-lang="ko">Swap It.</span>
             </a>
             <div class="nav-actions">
@@ -613,21 +623,41 @@
             const displayLang = LEGAL_LANGS.includes(lang) ? lang : "en";
             document.documentElement.dataset.lang = displayLang;
             document.documentElement.lang = HTML_LANGS[displayLang];
+            document.querySelectorAll('a[href^="index.html"]').forEach((a) => {
+                a.href = `index.html?lang=${displayLang}`;
+            });
             if (persist) {
                 localStorage.setItem("swapit-site-lang", displayLang);
             }
         };
 
         const requestedLang = new URLSearchParams(window.location.search).get("lang");
-        const storedLang = localStorage.getItem("swapit-site-lang");
+        let storedLang = null;
+        try { storedLang = localStorage.getItem("swapit-site-lang"); } catch (_) {}
         const initialLang = requestedLang || storedLang || "zh";
-        setLanguage(initialLang, { persist: LEGAL_LANGS.includes(initialLang) });
+        setLanguage(initialLang, { persist: Boolean(requestedLang) && LEGAL_LANGS.includes(initialLang) });
 
         document.querySelectorAll("[data-set-lang]").forEach((button) => {
             button.addEventListener("click", () => setLanguage(button.dataset.setLang));
         });
 
-        lucide.createIcons();
+        const INLINE_ICONS = {
+            "arrow-left": '<path d="m12 19-7-7 7-7"/><path d="M19 12H5"/>',
+            "clock-3": '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16.5 12"/>',
+            "cloud-off": '<path d="m2 2 20 20"/><path d="M5.782 5.782A7 7 0 0 0 9 19h8.5a4.5 4.5 0 0 0 1.307-.193"/><path d="M21.532 16.5A4.5 4.5 0 0 0 17.5 10h-1.79A7.008 7.008 0 0 0 10 5.07"/>',
+            "mail": '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>'
+        };
+        document.querySelectorAll("i[data-lucide]").forEach((node) => {
+            const p = INLINE_ICONS[node.dataset.lucide];
+            if (!p) return;
+            const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+            svg.setAttribute("width", "20"); svg.setAttribute("height", "20"); svg.setAttribute("viewBox", "0 0 24 24");
+            svg.setAttribute("fill", "none"); svg.setAttribute("stroke", "currentColor"); svg.setAttribute("stroke-width", "2");
+            svg.setAttribute("stroke-linecap", "round"); svg.setAttribute("stroke-linejoin", "round"); svg.setAttribute("aria-hidden", "true");
+            svg.innerHTML = p;
+            node.replaceWith(svg);
+        });
     </script>
+<script src="assets/web/lang-hint.js" defer></script>
 </body>
 </html>
