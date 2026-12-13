@@ -1,0 +1,2 @@
+# Rewrite NumFusion Puzzle Challenge deep-link fallback paths to puzzle/index.html
+/puzzle/* /puzzle/index.html 200
