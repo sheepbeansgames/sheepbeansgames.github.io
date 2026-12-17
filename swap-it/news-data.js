@@ -81,6 +81,14 @@ const newsData = {
         ],
         announcements: [
             {
+                date: "2026-12-08",
+                tag: "新版本",
+                version: "2.7.0",
+                platforms: ["ios", "android"],
+                title: "🗂️ 2.7.0：分類可以再細分，同款物品也分得清楚",
+                content: "東西一多，分類底下可以再細分；同一款放在不同地方，加個副標就認得出來。<br><br>新功能<br>・子分類：分類底下可以再建子分類，各自挑顏色和圖示，篩選時直接選。<br>・副標：同一款放在不同房間或有不同型號時，加上副標就分得出來。可以從廠牌、型號、規格或位置一鍵帶入。<br>・購買網址：常在固定賣場或網拍回購的，把網址存起來，補貨時點一下就打開。<br><br>優化<br>・小工具外觀：可以選跟隨系統、淺色或深色。<br>・備品換新：優先扣同規格的，也可以先選要換哪一批。<br>・切換提醒方式：用量和週期互換時，備品數量會一起換算。<br>・清單：有填副標才顯示，版面更精簡；分享帶入的商品名稱和價格也更準確。"
+            },
+            {
                 date: "2026-11-27",
                 tag: "新版本",
                 version: "2.6.0",
@@ -207,6 +215,15 @@ const newsData = {
                 statusCode: "done",
                 status: "已完成",
                 items: [
+                    "2.7.0：分類底下可以再建子分類，篩選時直接選。",
+                    "2.7.0：同款物品可以加副標，從廠牌、型號、規格或位置一鍵帶入。",
+                    "2.7.0：可以存購買網址，補貨時一點就打開。",
+                    "2.6.0：AI 拍照辨識（Beta）：拍一張照片，一次加好幾樣東西。",
+                    "2.6.0：同一樣東西放不同地方，可以各自設定自動扣除速度。",
+                    "2.6.0：收藏冊依期限分區，快到期的排前面。",
+                    "2.6.0：在購物清單上網找商品圖，點一下就帶進來。",
+                    "2.6.0：在購物網站按「分享」，直接加進購物清單。",
+                    "2.6.0：付費方案可以把資料匯出成檔案，換手機再匯入。",
                     "2.5.0：可以固定常用的用量，之後記錄只要點一下就好。",
                     "2.5.0：刪掉最新一筆紀錄時，可以選擇把數量和日期還原。",
                     "2.4.0：鎖定畫面小工具（iOS）：不用解鎖，就能看到該換的東西。",
@@ -321,6 +338,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-08",
+                tag: "New Version",
+                version: "2.7.0",
+                platforms: ["ios", "android"],
+                title: "🗂️ 2.7.0: Subcategories, plus subtitles for lookalike items",
+                content: "When things pile up, you can split a category further. Same item in different places? Add a subtitle and you'll tell them apart.<br><br>New<br>・Subcategories: create subcategories under a category, each with its own color and icon, and pick them right from filters.<br>・Subtitles: when the same item sits in different rooms or comes in different models, add a subtitle to tell them apart. Fill it in with one tap from brand, model, spec, or location.<br>・Purchase links: if you reorder from the same store or online shop, save the link and open it with one tap when restocking.<br><br>Improvements<br>・Widget appearance: choose System, Light, or Dark.<br>・Swapping spares: uses the same spec first, or pick which batch to open next.<br>・Switching reminder modes: spare counts convert too when you switch between usage and cycle.<br>・Lists: subtitles only show when filled in, for a cleaner layout. Shared product names and prices also carry over more accurately."
+            },
             {
                 date: "2026-11-27",
                 tag: "New Version",
@@ -448,6 +473,15 @@ const newsData = {
                 statusCode: "done",
                 status: "Done",
                 items: [
+                    "2.7.0: Create subcategories under a category and pick them right from filters.",
+                    "2.7.0: Add a subtitle to lookalike items, filled in with one tap from brand, model, spec, or location.",
+                    "2.7.0: Save a purchase link and open it with one tap when restocking.",
+                    "2.6.0: AI Scan (Beta): take one photo and add several items at once.",
+                    "2.6.0: Same item in different places: set a separate auto-deduct rate for each place.",
+                    "2.6.0: Collection is grouped by deadline, with items due soon first.",
+                    "2.6.0: Find product images from your shopping list and bring one in with a tap.",
+                    "2.6.0: Tap “Share” on a shopping site to add it to your shopping list.",
+                    "2.6.0: Paid plans can export data to a file and import it on a new phone.",
                     "2.5.0: Save your usual amount and log it with one tap.",
                     "2.5.0: When you delete the latest record, you can restore the amount and dates.",
                     "2.4.0: Lock Screen widgets (iOS): see what needs replacing without unlocking.",
@@ -562,6 +596,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-08",
+                tag: "新バージョン",
+                version: "2.7.0",
+                platforms: ["ios", "android"],
+                title: "🗂️ 2.7.0：カテゴリをさらに細かく、同じ商品もすぐ見分けられます",
+                content: "アイテムが増えても、カテゴリの中をさらに分けられます。同じものを別の場所で使っているなら、サブタイトルを付ければすぐ見分けられます。<br><br>新機能<br>・サブカテゴリ：カテゴリの中にサブカテゴリを作り、それぞれ色とアイコンを設定。絞り込みからそのまま選べます。<br>・サブタイトル：同じものを別の部屋で使うときや型番が違うときに付けて区別。ブランド・型番・仕様・場所からワンタップで入力できます。<br>・購入リンク：いつも同じお店やネットショップで買うなら、リンクを保存しておけば補充時にタップですぐ開けます。<br><br>改善<br>・ウィジェットの外観：システム・ライト・ダークから選べます。<br>・ストック交換：同じ仕様から優先して減らし、次に使うロットも先に選べます。<br>・リマインド切替：使用量と周期を切り替えるとき、ストック数もまとめて換算します。<br>・リスト：サブタイトルは入力したときだけ表示して、すっきり見やすく。共有時の商品名や価格の取り込みもより正確になりました。"
+            },
             {
                 date: "2026-11-27",
                 tag: "新バージョン",
@@ -689,6 +731,15 @@ const newsData = {
                 statusCode: "done",
                 status: "完了",
                 items: [
+                    "2.7.0: カテゴリの中にサブカテゴリを作り、絞り込みからそのまま選べます。",
+                    "2.7.0: 同じ商品にサブタイトルを付けて区別。ブランド・型番・仕様・場所からワンタップで入力できます。",
+                    "2.7.0: 購入リンクを保存して、補充時にタップですぐ開けます。",
+                    "2.6.0: AI 認識（Beta）：写真 1 枚で、いくつものアイテムをまとめて追加。",
+                    "2.6.0: 同じものを別の場所に置いても、場所ごとに自動で減らすペースを設定できます。",
+                    "2.6.0: コレクションを期限別に分け、期限が近いものが先頭に。",
+                    "2.6.0: 買い物リストから商品画像を探し、タップで取り込み。",
+                    "2.6.0: ショッピングサイトで「共有」をタップすると、買い物リストに追加。",
+                    "2.6.0: 有料プランならデータをファイルに保存して、新しいスマホでインポート。",
                     "2.5.0: よく使う量を固定して、ワンタップで記録できます。",
                     "2.5.0: 最新の記録を削除するとき、数量と日付を元に戻せます。",
                     "2.4.0: ロック画面ウィジェット（iOS）：ロックを解除しなくても、交換が必要なものを確認できます。",
@@ -803,6 +854,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-08",
+                tag: "새 버전",
+                version: "2.7.0",
+                platforms: ["ios", "android"],
+                title: "🗂️ 2.7.0: 카테고리를 더 세분화하고, 같은 물건도 쉽게 구분해요",
+                content: "물건이 많아지면 카테고리 아래를 한 번 더 나눌 수 있어요. 같은 물건을 여러 곳에 두었다면 부제를 붙여 바로 구분해요.<br><br>새 기능<br>・하위 카테고리: 카테고리 아래에 하위 카테고리를 만들고 각각 색상과 아이콘을 골라, 필터에서 바로 선택해요.<br>・부제: 같은 물건을 다른 방에 두거나 모델이 다를 때 부제를 붙여 구분해요. 브랜드·모델명·규격·위치에서 한 번에 불러올 수 있어요.<br>・구매 링크: 늘 같은 매장이나 쇼핑몰에서 다시 산다면 링크를 저장해 두고, 보충할 때 한 번 눌러 바로 열어요.<br><br>개선<br>・위젯 모양: 시스템, 라이트, 다크 중에서 고를 수 있어요.<br>・여분 교체: 같은 규격부터 먼저 차감하고, 다음에 쓸 배치도 미리 고를 수 있어요.<br>・알림 방식 전환: 사용량과 주기를 바꿀 때 여분 수량도 함께 환산돼요.<br>・목록: 부제는 입력했을 때만 보여 화면이 깔끔해요. 공유할 때 상품명과 가격도 더 정확하게 가져와요."
+            },
             {
                 date: "2026-11-27",
                 tag: "새 버전",
@@ -930,6 +989,15 @@ const newsData = {
                 statusCode: "done",
                 status: "완료",
                 items: [
+                    "2.7.0: 카테고리 아래에 하위 카테고리를 만들고 필터에서 바로 선택해요.",
+                    "2.7.0: 같은 물건에 부제를 붙여 구분하고, 브랜드·모델명·규격·위치에서 한 번에 불러와요.",
+                    "2.7.0: 구매 링크를 저장해 두고 보충할 때 한 번 눌러 열어요.",
+                    "2.6.0: AI 인식(Beta): 사진 한 장으로 여러 물건을 한 번에 추가해요.",
+                    "2.6.0: 같은 물건을 여러 곳에 두어도 장소마다 자동 차감 속도를 따로 설정해요.",
+                    "2.6.0: 컬렉션을 기한별로 나누고, 곧 기한이 되는 물건을 맨 앞에 보여줘요.",
+                    "2.6.0: 쇼핑 목록에서 상품 이미지를 찾아 한 번 눌러 가져와요.",
+                    "2.6.0: 쇼핑 사이트에서 「공유」를 누르면 쇼핑 목록에 추가돼요.",
+                    "2.6.0: 유료 요금제는 데이터를 파일로 내보내고 새 휴대폰에서 가져올 수 있어요.",
                     "2.5.0: 자주 쓰는 양을 고정하고 한 번만 눌러 기록할 수 있어요.",
                     "2.5.0: 최신 기록을 삭제할 때 수량과 날짜를 되돌릴 수 있어요.",
                     "2.4.0: 잠금 화면 위젯(iOS): 잠금을 풀지 않아도 바꿀 물건을 확인할 수 있어요.",
