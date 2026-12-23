@@ -7,7 +7,7 @@
     <script>(function(){var h=document.documentElement,p=h.getAttribute("data-lang"),f=h.getAttribute("data-page-file"),r=h.getAttribute("data-site-root")||"",L=["zh","en","ja","ko"],u,q,s=null;try{u=new URL(location.href);q=u.searchParams.get("lang")}catch(_){return}try{s=localStorage.getItem("swapit-site-lang")}catch(_){}if(L.indexOf(q)>=0){try{localStorage.setItem("swapit-site-lang",q)}catch(_){}}var t=L.indexOf(q)>=0?q:(p==="zh"&&L.indexOf(s)>=0?s:p);if(t===p)return;u.searchParams.delete("lang");location.replace(r+(t==="zh"?"":t+"/")+f+u.search+u.hash);})();</script>
     <title>Swap It. | 식품 기한·생활용품 교체 알림·재고 관리</title>
     <meta name="description" content="식품의 유통기한·소비기한, 냉장고 식재료와 화장품의 개봉 후 사용기한을 기록해요. 칫솔과 필터의 교체 주기, 예비품 재고와 구매 내역을 가족과 함께 관리하세요.">
-    <meta name="keywords" content="Swap It, 교체 알림 앱, 재고 관리 앱, 보충 알림, 장보기 목록, 생활용품 관리, 사용량 추적">
+    <meta name="keywords" content="Swap It, 교체 알림 앱, 재고 관리 앱, 보충 알림, 쇼핑 목록, 생활용품 관리, 사용량 추적">
     <meta name="robots" content="index, follow">
     <meta name="author" content="SheepBeansGames">
     <meta name="theme-color" content="#df6338">
@@ -117,7 +117,7 @@
                 "name": "\"Swap It.\"은 어떤 앱인가요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Swap It.은 생활용품 교체 알림 앱입니다. 칫솔, 필터, 콘택트렌즈 같은 소모품의 교체 주기를 추적하고 비품 재고와 보충 장보기 목록을 관리해 줍니다."
+                    "text": "Swap It.은 생활용품 교체 알림 앱입니다. 칫솔, 필터, 콘택트렌즈 같은 소모품의 교체 주기를 추적하고 비품 재고와 보충 쇼핑 목록을 관리해 줍니다."
                 }
             },
             {
@@ -141,7 +141,7 @@
                 "name": "스마트폰 기본 \"미리 알림\"과 무엇이 다른가요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "일반 할 일 목록이 아니라 \"물건 상태\"로 생활용품을 관리합니다. 사용 중, 기한 임박, 오늘 교체, 재고 부족이 한눈에 보이고 비품 수량, 보충, 장보기 목록까지 챙길 수 있습니다."
+                    "text": "일반 할 일 목록이 아니라 \"물건 상태\"로 생활용품을 관리합니다. 사용 중, 기한 임박, 오늘 교체, 재고 부족이 한눈에 보이고 비품 수량, 보충, 쇼핑 목록까지 챙길 수 있습니다."
                 }
             },
             {
@@ -149,7 +149,7 @@
                 "name": "비품이 떨어질 때 보충을 알려주나요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "네. 비품이 설정한 안전 재고 아래로 떨어지면 보충할 때를 알려주고, 필요한 물건을 장보기 목록으로 정리해 줍니다."
+                    "text": "네. 비품이 설정한 안전 재고 아래로 떨어지면 보충할 때를 알려주고, 필요한 물건을 쇼핑 목록으로 정리해 줍니다."
                 }
             },
             {
@@ -157,7 +157,7 @@
                 "name": "영양제나 약처럼 조금씩 줄어드는 것도 추적할 수 있나요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "가능합니다. 남은 양을 기록하면 사용 빈도로 소비를 추정해, 영양제·약·세제가 떨어지기 전에 알려줍니다. 매일 직접 셀 필요가 없어요."
+                    "text": "가능합니다. 남은 양을 입력하고 얼마나 자주, 얼마나 쓰는지 설정하면 남은 양을 자동으로 추정해, 영양제·약·세제가 떨어지기 전에 알려줍니다. 매일 직접 셀 필요가 없습니다."
                 }
             },
             {
@@ -1827,7 +1827,7 @@
         <section class="hero">
             <div class="wrap hero-grid">
                 <div class="hero-copy-block reveal">
-                    <span class="product-version">2.7.0</span>
+                    <span class="product-version">2.9.0</span>
                     <h1><span data-lang="ko">Swap It.<small style="display:block;font-size:0.36em;font-weight:800;letter-spacing:0;margin-top:10px;">교체 시기 알림</small></span></h1>
                     
                     <p class="hero-lead" data-lang="ko">교체할 때도, 보충할 때도 잊지 않게.</p>
@@ -1890,7 +1890,7 @@
                     <article class="quick-card reveal" data-target="shopping-details">
                         <div class="quick-icon"><i data-lucide="shopping-cart"></i></div>
                         
-                        <h3 data-lang="ko">장보기 목록과 공유 추가</h3>
+                        <h3 data-lang="ko">쇼핑 목록과 공유 추가</h3>
                         
                         <p data-lang="ko">보충할 물건을 자동으로 목록에 모으고, 사고 싶은 물건은 직접 입력·이미지 검색·다른 앱 공유로 바로 추가해요.</p>
                     </article>
@@ -1920,7 +1920,7 @@
                         
                         <h3 data-lang="ko">구매 정보와 가격 비교</h3>
                         
-                        <p data-lang="ko">구매처, 금액, 규격과 수량을 남기고, 구매 링크를 저장해 보충할 때 바로 열 수 있어요. 지난 구매를 찾아보고 고급 차트로 단가 변화를 확인할 수 있어요.</p>
+                        <p data-lang="ko">구매처, 금액, 규격과 수량을 남기고, 구매 링크를 저장해 보충할 때 바로 열 수 있어요. 지난 구매를 찾아보고, Lite부터는 차트로 단가 변화도 확인할 수 있어요.</p>
                     </article>
                     <article class="quick-card reveal" data-target="analysis-details">
                         <div class="quick-icon"><i data-lucide="chart-no-axes-combined"></i></div>
@@ -1966,7 +1966,8 @@
                         <p data-lang="ko">오늘 교체하거나 보충하거나 처리해야 할 물건을 긴급도 순으로 정리해, 열자마자 핵심이 보입니다.</p>
                         <ul class="feature-list">
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">기한 교체와 보충을 한 화면에</span></li>
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">잠시 미뤄둘 수 있어 생활 리듬을 해치지 않아요</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">미룰 때 이유를 적어 두면 카드와 알림에도 함께 표시</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">홈 화면이나 iPhone 잠금 화면에 위젯을 두면 앱을 열지 않아도 확인</span></li>
                         </ul>
                     </div>
                     <div class="screen-pair single" aria-label="오늘의 알림 화면">
@@ -1999,7 +2000,7 @@
                         
                         <h3 data-lang="ko">칫솔, 수건, 필터를 바꿀 때가 되기 전에 알려줍니다</h3>
                         
-                        <p data-lang="ko">물건마다 사용 주기와 알림 날짜를 설정할 수 있어, 칫솔·수건·필터·콘택트렌즈·에어컨 필터 같은 정기 교체품에 잘 맞습니다.</p>
+                        <p data-lang="ko">물건마다 사용 주기를 설정하거나 매주·매월·매년 정해진 날을 지정할 수 있어, 칫솔·수건·필터·콘택트렌즈·에어컨 필터 같은 정기 교체품에 잘 맞습니다.</p>
                         <ul class="feature-list">
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">실제 교체일로 다음 알림을 보정</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">주기, 상태, 사용 일수를 함께 표시</span></li>
@@ -2031,15 +2032,16 @@
 
                 <article class="feature-row reveal" id="shopping-details">
                     <div class="feature-copy">
-                        <div class="feature-kicker"><i data-lucide="shopping-cart"></i> 05 <span data-lang="ko">장보기 목록과 공유 추가</span></div>
+                        <div class="feature-kicker"><i data-lucide="shopping-cart"></i> 05 <span data-lang="ko">쇼핑 목록과 공유 추가</span></div>
                         
                         <h3 data-lang="ko">재고 부족은 자동으로, 쇼핑하다 찾은 상품도 공유로 바로</h3>
                         
-                        <p data-lang="ko">재고가 부족한 물건은 자동으로 장보기 목록에 모입니다. 쇼핑몰이나 다른 앱에서 사고 싶은 상품을 찾으면 공유 한 번으로 목록이나 재고에 바로 담고, 목록 안에서 상품 이미지도 검색해 가져올 수 있어요.</p>
+                        <p data-lang="ko">재고가 부족한 물건은 자동으로 쇼핑 목록에 모입니다. 쇼핑몰이나 다른 앱에서 사고 싶은 상품을 찾으면 공유 한 번으로 목록이나 재고에 바로 담고, 목록 안에서 상품 이미지도 검색해 가져올 수 있어요.</p>
                         <ul class="feature-list">
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">안전 재고 기준으로 자동 정리되고, 구매 후 바로 재고에 반영</span></li>
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">다른 앱에서 공유해 장보기 목록 또는 재고로 바로 추가</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">다른 앱에서 공유해 쇼핑 목록 또는 재고로 바로 추가</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">생각난 물건을 바로 입력하거나 온라인 상품 이미지를 검색해 한 번에 추가</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">가격을 기록한 물건은 목록에 예상 금액과 합계를 표시</span></li>
                         </ul>
                     </div>
                     <div class="share-visual-pair" aria-label="장보기 목록과 다른 앱에서 공유해 추가하는 화면">
@@ -2057,7 +2059,7 @@
                         
                         <h3 data-lang="ko">어디서 얼마에 샀는지, 나중에도 확인해요</h3>
                         
-                        <p data-lang="ko">구매처, 금액, 규격과 수량을 기록하고 구매 내역을 찾아봐요. 고급 차트로 단가와 구매처의 변화를 확인해 다음 구매 전에 비교할 수 있어요.</p>
+                        <p data-lang="ko">구매처, 금액, 규격과 수량을 기록하고 구매 내역을 찾아봐요. Lite부터는 차트로 지난 단가와 구매처를 확인해 다음 구매 전에 비교할 수 있어요.</p>
                     </div>
                     <div class="screen-pair">
                         <div class="phone-frame"><img src="../assets/web/screenshots/ko/58_purchase_compare.webp" data-screen="58_purchase_compare.webp" alt="구매처, 금액과 가격 기록" width="720" height="1564" loading="lazy" decoding="async"></div>
@@ -2103,7 +2105,7 @@
                         
                         <h3 data-lang="ko">자주 늦게 바꾸는 물건과 지출을 돌아봐요</h3>
                         
-                        <p data-lang="ko">제때 교체했는지, 늦게 교체했는지 돌아보고 구매 지출을 월별·물품별로 확인할 수 있어요.</p>
+                        <p data-lang="ko">Lite부터 쓸 수 있어요. 제때 교체했는지, 늦게 교체했는지 돌아보고 구매 지출을 월별·물품별로 확인할 수 있어요.</p>
                     </div>
                     <div class="screen-pair">
                         <div class="phone-frame"><img src="../assets/web/screenshots/ko/59_advanced_review.webp" data-screen="59_advanced_review.webp" alt="교체 돌아보기: 제때 교체와 늦은 교체" width="720" height="1564" loading="lazy" decoding="async"></div>
@@ -2123,7 +2125,7 @@
                         
                         <p data-lang="ko">가족을 만들고 초대하면, 누가 있는지, 누가 휴지를 보충했는지, 집에 무엇이 있는지를 한 화면에서 볼 수 있습니다. 보충과 교체는 가족 활동에 남습니다.</p>
                         <ul class="feature-list">
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">초대 코드로 가족을 추가</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">초대 링크나 초대 코드를 보내 가족을 추가</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">구성원 줄, 가족 활동, 물건 목록이 한 페이지에</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="ko">보충과 교체는 가족 활동에 남습니다</span></li>
                         </ul>
@@ -2145,7 +2147,7 @@
                         <h2 data-lang="ko">만들기, 분류, 둘러보기가 더 직관적으로</h2>
                     </div>
                     
-                    <p data-lang="ko">사진, 템플릿, 공간별 분류로 생활용품 정리에 드는 수고를 줄입니다. 수동 입력은 줄이고, 진짜 쓸모 있는 기록은 늘립니다.</p>
+                    <p data-lang="ko">사진, 템플릿, 보관 위치와 카테고리로 생활용품 정리에 드는 수고를 줄입니다. 수동 입력은 줄이고, 진짜 쓸모 있는 기록은 늘립니다.</p>
                 </div>
                 <div class="quick-grid organize-grid">
                     <article class="quick-card reveal" data-target="ai-capture">
@@ -2165,9 +2167,9 @@
                     <article class="quick-card reveal">
                         <div class="quick-icon"><i data-lucide="map-pin"></i></div>
                         
-                        <h3 data-lang="ko">공간별 분류</h3>
+                        <h3 data-lang="ko">보관 위치와 카테고리</h3>
                         
-                        <p data-lang="ko">거실, 주방, 욕실, 침실 등 위치별로 물건을 정리하고 하위 카테고리로 더 나눌 수 있어, 찾을 때도 재고를 확인할 때도 더 명확합니다.</p>
+                        <p data-lang="ko">거실, 주방, 욕실, 침실 등 위치별로 물건을 정리하고, Lite부터는 하위 카테고리로 더 나눌 수 있어요. 집과 회사처럼 따로 관리하고 싶을 때는 개인 공간을 나눠 만들 수 있어요.</p>
                     </article>
                 </div>
                 <div class="ai-showcase reveal" id="ai-capture">
@@ -2271,7 +2273,7 @@
                         
                         <p data-lang="ko">세탁세제, 세탁 캡슐, 주방세제, 스펀지, 쓰레기봉투, 휴지.</p>
                         
-                        <p data-lang="ko">사용량과 예비품을 나누고 크기별 규격을 구분해 재고가 부족한 물품을 장보기 목록으로 정리해요.</p>
+                        <p data-lang="ko">사용량과 예비품을 나누고 크기별 규격을 구분해 재고가 부족한 물품을 쇼핑 목록으로 정리해요.</p>
                     </article>
                     <article class="use-case-card reveal">
                         <i data-lucide="fan" aria-hidden="true"></i>
@@ -2378,7 +2380,7 @@
                     <details class="faq-item" open>
                         <summary><span data-lang="ko">"Swap It."은 어떤 앱인가요?</span></summary>
                         
-                        <div class="faq-answer" data-lang="ko">Swap It.은 생활용품 교체 알림 앱입니다. 칫솔, 필터, 콘택트렌즈 같은 소모품의 교체 주기를 추적하고 비품 재고와 보충 장보기 목록을 관리해 줍니다.</div>
+                        <div class="faq-answer" data-lang="ko">Swap It.은 생활용품 교체 알림 앱입니다. 칫솔, 필터, 콘택트렌즈 같은 소모품의 교체 주기를 추적하고 비품 재고와 보충 쇼핑 목록을 관리해 줍니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="ko">어떤 물건의 교체를 알려주나요?</span></summary>
@@ -2393,17 +2395,17 @@
                     <details class="faq-item">
                         <summary><span data-lang="ko">스마트폰 기본 "미리 알림"과 무엇이 다른가요?</span></summary>
                         
-                        <div class="faq-answer" data-lang="ko">일반 할 일 목록이 아니라 "물건 상태"로 생활용품을 관리합니다. 사용 중, 기한 임박, 오늘 교체, 재고 부족이 한눈에 보이고 비품 수량, 보충, 장보기 목록까지 챙길 수 있습니다.</div>
+                        <div class="faq-answer" data-lang="ko">일반 할 일 목록이 아니라 "물건 상태"로 생활용품을 관리합니다. 사용 중, 기한 임박, 오늘 교체, 재고 부족이 한눈에 보이고 비품 수량, 보충, 쇼핑 목록까지 챙길 수 있습니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="ko">비품이 떨어질 때 보충을 알려주나요?</span></summary>
                         
-                        <div class="faq-answer" data-lang="ko">네. 비품이 설정한 안전 재고 아래로 떨어지면 보충할 때를 알려주고, 필요한 물건을 장보기 목록으로 정리해 줍니다.</div>
+                        <div class="faq-answer" data-lang="ko">네. 비품이 설정한 안전 재고 아래로 떨어지면 보충할 때를 알려주고, 필요한 물건을 쇼핑 목록으로 정리해 줍니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="ko">영양제나 약처럼 조금씩 줄어드는 것도 추적할 수 있나요?</span></summary>
                         
-                        <div class="faq-answer" data-lang="ko">가능합니다. 남은 양을 기록하면 사용 빈도로 소비를 추정해, 영양제·약·세제가 떨어지기 전에 알려줍니다. 매일 직접 셀 필요가 없어요.</div>
+                        <div class="faq-answer" data-lang="ko">가능합니다. 남은 양을 입력하고 얼마나 자주, 얼마나 쓰는지 설정하면 남은 양을 자동으로 추정해, 영양제·약·세제가 떨어지기 전에 알려줍니다. 매일 직접 셀 필요가 없습니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="ko">가족과 함께 기록할 수 있나요?</span></summary>
@@ -2498,7 +2500,7 @@
             ko: {
                 title: "Swap It. | 식품 기한·생활용품 교체 알림·재고 관리",
                 description: "식품의 유통기한·소비기한, 냉장고 식재료와 화장품의 개봉 후 사용기한을 기록해요. 칫솔과 필터의 교체 주기, 예비품 재고와 구매 내역을 가족과 함께 관리하세요.",
-                keywords: "Swap It, 교체 알림 앱, 재고 관리 앱, 보충 알림, 장보기 목록, 생활용품 관리, 사용량 추적",
+                keywords: "Swap It, 교체 알림 앱, 재고 관리 앱, 보충 알림, 쇼핑 목록, 생활용품 관리, 사용량 추적",
                 ogTitle: "Swap It. — 교체할 때도, 보충할 때도 잊지 않게",
                 ogDescription: "식품의 유통기한·소비기한, 냉장고 식재료와 화장품의 개봉 후 사용기한을 기록해요. 칫솔과 필터의 교체 주기, 예비품 재고와 구매 내역을 가족과 함께 관리하세요.",
                 imageAlt: "Swap It. 앱 화면과 기능 미리보기"

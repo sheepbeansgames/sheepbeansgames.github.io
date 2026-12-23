@@ -92,7 +92,10 @@
             "開封後使用期限（PAO）",
             "同款物品多處追蹤",
             "AI 拍照辨識（Beta）：一張照片一次辨識多樣用品",
-            "從其他 App 分享商品或上網搜圖加入購物清單"
+            "從其他 App 分享商品或上網搜圖加入購物清單",
+            "主畫面小工具與鎖定畫面小工具（鎖定畫面限 iPhone）",
+            "個人空間跨裝置同步（Plus、Pro）",
+            "資料匯出與匯入（Lite 以上）"
         ],
         "author": {
             "@type": "Organization",
@@ -165,7 +168,7 @@
                 "name": "備品快用完時會提醒我補貨嗎？",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "會。當備品低於你設定的安全存量，App 會提醒你該補貨，並把待補物品整理成出門購物清單。"
+                    "text": "會。當備品低於你設定的安全庫存，App 會提醒你該補貨，並把待補物品整理成出門購物清單。"
                 }
             },
             {
@@ -173,7 +176,7 @@
                 "name": "可以追蹤保健食品、藥品這類會慢慢用完的東西嗎？",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "可以。記錄剩餘量後，App 會依使用頻率估算消耗，保健食品、藥品、清潔劑快用完前主動提醒，不必每天手動清點。"
+                    "text": "可以。填好剩餘量，再設定使用頻率（多久用多少），App 就會自動估算還剩多少，保健食品、藥品、清潔劑快用完前主動提醒，不必每天手動清點。"
                 }
             },
             {
@@ -1843,7 +1846,7 @@
         <section class="hero">
             <div class="wrap hero-grid">
                 <div class="hero-copy-block reveal">
-                    <span class="product-version">2.7.0</span>
+                    <span class="product-version">2.9.0</span>
                     <h1><span data-lang="zh">該換了吧</span><span data-lang="en">Swap It.</span><span data-lang="ja">Swap It.<small style="display:block;font-size:0.36em;font-weight:800;letter-spacing:0;margin-top:10px;">そろそろ交換</small></span><span data-lang="ko">Swap It.<small style="display:block;font-size:0.36em;font-weight:800;letter-spacing:0;margin-top:10px;">교체 시기 알림</small></span></h1>
                     <p class="hero-lead" data-lang="zh">記住該換、該補的日子。</p>
                     <p class="hero-lead" data-lang="en">Know when to replace and restock.</p>
@@ -1875,7 +1878,7 @@
 
                 <div class="proof-row reveal" aria-label="重點功能">
                     <div class="proof"><strong data-lang="zh">週期</strong><strong data-lang="en">Cycles</strong><strong data-lang="ja">サイクル</strong><strong data-lang="ko">주기</strong><span data-lang="zh">牙刷、濾芯、隱形眼鏡等定期用品</span><span data-lang="en">Toothbrushes, filters, contacts, and other recurring items</span><span data-lang="ja">歯ブラシ・フィルター・コンタクトなどの定期消耗品</span><span data-lang="ko">칫솔, 필터, 콘택트렌즈 등 주기적 소모품</span></div>
-                    <div class="proof"><strong data-lang="zh">庫存</strong><strong data-lang="en">Stock</strong><strong data-lang="ja">在庫</strong><strong data-lang="ko">재고</strong><span data-lang="zh">安全存量偏低時提醒你該補貨了</span><span data-lang="en">Get reminded when household backup stock runs low</span><span data-lang="ja">安全在庫を下回ると買い足しをお知らせ</span><span data-lang="ko">안전 재고 아래로 떨어지면 보충 알림</span></div>
+                    <div class="proof"><strong data-lang="zh">庫存</strong><strong data-lang="en">Stock</strong><strong data-lang="ja">在庫</strong><strong data-lang="ko">재고</strong><span data-lang="zh">低於安全庫存時提醒你該補貨了</span><span data-lang="en">Get reminded when household backup stock runs low</span><span data-lang="ja">安全在庫を下回ると買い足しをお知らせ</span><span data-lang="ko">안전 재고 아래로 떨어지면 보충 알림</span></div>
                     <div class="proof"><strong data-lang="zh">家庭</strong><strong data-lang="en">Family</strong><strong data-lang="ja">家族</strong><strong data-lang="ko">가족</strong><span data-lang="zh">邀請進來，一起看該換該補</span><span data-lang="en">Invite people in and keep track together</span><span data-lang="ja">招けば、替えどきを一緒に見られる</span><span data-lang="ko">초대하면 교체와 보충을 함께 봅니다</span></div>
                 </div>
             </div>
@@ -1924,7 +1927,7 @@
                         <h3 data-lang="zh">購物清單與分享加入</h3>
                         <h3 data-lang="en">Shopping List &amp; Quick Share</h3>
                         <h3 data-lang="ja">買い物リストと共有追加</h3>
-                        <h3 data-lang="ko">장보기 목록과 공유 추가</h3>
+                        <h3 data-lang="ko">쇼핑 목록과 공유 추가</h3>
                         <p data-lang="zh">待補貨物品自動彙整成購物清單；看到想買的也能打字、搜圖，或從其他 App 直接分享加入。</p>
                         <p data-lang="en">Restock items gather into a shopping list automatically—or add anything you spot by typing, searching images, or sharing from other apps.</p>
                         <p data-lang="ja">買い足しが必要なものを自動でリスト化。欲しいものを見つけたら入力・画像検索、他アプリからの共有でもすぐ追加できます。</p>
@@ -1969,10 +1972,10 @@
                         <h3 data-lang="en">Purchases &amp; Price Comparison</h3>
                         <h3 data-lang="ja">購入情報と価格比較</h3>
                         <h3 data-lang="ko">구매 정보와 가격 비교</h3>
-                        <p data-lang="zh">記下在哪買、花多少、規格與數量，還能存購買網址，補貨時一點就開；可回查歷次購買，進階圖表可查看單價變化。</p>
-                        <p data-lang="en">Record the store, amount paid, size, and quantity, and save a purchase link to reopen when restocking. Review past purchases and use advanced charts to see unit-price changes.</p>
-                        <p data-lang="ja">購入先・金額・規格・数量を記録し、購入リンクを保存すれば補充時にすぐ開けます。過去の購入を見返し、詳細グラフで単価の変化を確認できます。</p>
-                        <p data-lang="ko">구매처, 금액, 규격과 수량을 남기고, 구매 링크를 저장해 보충할 때 바로 열 수 있어요. 지난 구매를 찾아보고 고급 차트로 단가 변화를 확인할 수 있어요.</p>
+                        <p data-lang="zh">記下在哪買、花多少、規格與數量，還能存購買網址，補貨時一點就開；可回查歷次購買，Lite 起還有圖表看單價變化。</p>
+                        <p data-lang="en">Record the store, amount paid, size, and quantity, and save a purchase link to reopen when restocking. Review past purchases. With Lite and above, charts also show unit-price changes.</p>
+                        <p data-lang="ja">購入先・金額・規格・数量を記録し、購入リンクを保存すれば補充時にすぐ開けます。過去の購入を見返せて、Lite 以上ではグラフで単価の変化も確認できます。</p>
+                        <p data-lang="ko">구매처, 금액, 규격과 수량을 남기고, 구매 링크를 저장해 보충할 때 바로 열 수 있어요. 지난 구매를 찾아보고, Lite부터는 차트로 단가 변화도 확인할 수 있어요.</p>
                     </article>
                     <article class="quick-card reveal" data-target="analysis-details">
                         <div class="quick-icon"><i data-lucide="chart-no-axes-combined"></i></div>
@@ -1981,7 +1984,7 @@
                         <h3 data-lang="ja">統計と詳細分析</h3>
                         <h3 data-lang="ko">통계와 고급 분석</h3>
                         <p data-lang="zh">查看本月更換、補貨次數與花費；Lite 起可分析換新節奏、晚換情況與各項購買花費。</p>
-                        <p data-lang="en">See monthly replacement and restock counts and spending. From Lite, you also get replacement trends, late-replacement reviews, and purchase-spending analysis.</p>
+                        <p data-lang="en">See monthly replacement and restock counts and spending. With Lite and above, you also get replacement trends, late-replacement reviews, and purchase-spending analysis.</p>
                         <p data-lang="ja">今月の交換・補充回数と金額を確認。Lite 以上では交換ペース、交換の遅れ、購入金額を分析できます。</p>
                         <p data-lang="ko">월별 교체·보충 횟수와 지출을 확인해요. Lite부터는 교체 주기, 늦은 교체와 구매 지출을 분석할 수 있어요.</p>
                     </article>
@@ -2030,7 +2033,8 @@
                         <p data-lang="ko">오늘 교체하거나 보충하거나 처리해야 할 물건을 긴급도 순으로 정리해, 열자마자 핵심이 보입니다.</p>
                         <ul class="feature-list">
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">到期更換與待補貨集中呈現</span><span data-lang="en">Due replacements and restocks in one view</span><span data-lang="ja">期限の交換と買い足しをまとめて表示</span><span data-lang="ko">기한 교체와 보충을 한 화면에</span></li>
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">可先延後處理，不打亂真實生活節奏</span><span data-lang="en">Snooze items when life needs more room</span><span data-lang="ja">先送りもできて、暮らしのペースを崩さない</span><span data-lang="ko">잠시 미뤄둘 수 있어 생활 리듬을 해치지 않아요</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">可先延後並寫下原因，之後卡片和通知都會帶出來</span><span data-lang="en">Snooze an item with a reason, and see it on the card and in notifications</span><span data-lang="ja">スヌーズするときに理由を残せば、カードや通知にも表示</span><span data-lang="ko">미룰 때 이유를 적어 두면 카드와 알림에도 함께 표시</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">放上主畫面小工具或 iPhone 鎖定畫面小工具，不開 App 也看得到</span><span data-lang="en">Add a Home Screen or iPhone Lock Screen widget to check without opening the app</span><span data-lang="ja">ホーム画面や iPhone のロック画面にウィジェットを置けば、アプリを開かなくても確認できる</span><span data-lang="ko">홈 화면이나 iPhone 잠금 화면에 위젯을 두면 앱을 열지 않아도 확인</span></li>
                         </ul>
                     </div>
                     <div class="screen-pair single" aria-label="今日提醒畫面">
@@ -2068,10 +2072,10 @@
                         <h3 data-lang="en">Know before toothbrushes, towels, and filters need replacing</h3>
                         <h3 data-lang="ja">歯ブラシ・タオル・フィルター、替えどきの前に分かる</h3>
                         <h3 data-lang="ko">칫솔, 수건, 필터를 바꿀 때가 되기 전에 알려줍니다</h3>
-                        <p data-lang="zh">為每個物品設定使用週期與提醒日期，適合牙刷、毛巾、濾芯、隱形眼鏡、空調濾網等定期更換品。</p>
-                        <p data-lang="en">Set a usage cycle and reminder date for each item, from toothbrushes and towels to filters, contact lenses, and appliance consumables.</p>
-                        <p data-lang="ja">アイテムごとに使用サイクルとリマインド日を設定。歯ブラシ・タオル・フィルター・コンタクト・エアコンフィルターなどの定期交換品にぴったりです。</p>
-                        <p data-lang="ko">물건마다 사용 주기와 알림 날짜를 설정할 수 있어, 칫솔·수건·필터·콘택트렌즈·에어컨 필터 같은 정기 교체품에 잘 맞습니다.</p>
+                        <p data-lang="zh">為每個物品設定使用週期，也能指定每週、每月或每年的固定日子，適合牙刷、毛巾、濾芯、隱形眼鏡、空調濾網等定期更換品。</p>
+                        <p data-lang="en">Set a usage cycle for each item, or pick a fixed day every week, month, or year. It works for toothbrushes, towels, filters, contact lenses, and appliance consumables.</p>
+                        <p data-lang="ja">アイテムごとに使用サイクルを設定。毎週・毎月・毎年の決まった日も指定できます。歯ブラシ・タオル・フィルター・コンタクト・エアコンフィルターなどの定期交換品にぴったりです。</p>
+                        <p data-lang="ko">물건마다 사용 주기를 설정하거나 매주·매월·매년 정해진 날을 지정할 수 있어, 칫솔·수건·필터·콘택트렌즈·에어컨 필터 같은 정기 교체품에 잘 맞습니다.</p>
                         <ul class="feature-list">
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">用實際更換日校準下一次提醒</span><span data-lang="en">Use the actual replacement date to calibrate the next reminder</span><span data-lang="ja">実際の交換日で次のリマインドを補正</span><span data-lang="ko">실제 교체일로 다음 알림을 보정</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">週期、狀態與使用天數同步顯示</span><span data-lang="en">See cycle, status, and usage days together</span><span data-lang="ja">サイクル・状態・使用日数をまとめて表示</span><span data-lang="ko">주기, 상태, 사용 일수를 함께 표시</span></li>
@@ -2107,7 +2111,7 @@
 
                 <article class="feature-row reveal" id="shopping-details">
                     <div class="feature-copy">
-                        <div class="feature-kicker"><i data-lucide="shopping-cart"></i> 05 <span data-lang="zh">購物清單與分享加入</span><span data-lang="en">Shopping List &amp; Share</span><span data-lang="ja">買い物リストと共有追加</span><span data-lang="ko">장보기 목록과 공유 추가</span></div>
+                        <div class="feature-kicker"><i data-lucide="shopping-cart"></i> 05 <span data-lang="zh">購物清單與分享加入</span><span data-lang="en">Shopping List &amp; Share</span><span data-lang="ja">買い物リストと共有追加</span><span data-lang="ko">쇼핑 목록과 공유 추가</span></div>
                         <h3 data-lang="zh">缺貨自動整理，滑網拍看到也能順手分享</h3>
                         <h3 data-lang="en">Auto-filled from low stock, or shared from any app</h3>
                         <h3 data-lang="ja">在庫不足は自動で、見つけた商品も共有ですぐ追加</h3>
@@ -2115,11 +2119,12 @@
                         <p data-lang="zh">庫存不足的物品自動彙整成購物清單；在購物網站或其他 App 看到想買的商品，按「分享」就能直接送進購物清單或放進庫存，也能在清單裡上網搜圖帶入。</p>
                         <p data-lang="en">Low-stock items collect into your shopping list automatically. Spot something in a shopping site or another app? Share it straight into your list or inventory, or search product photos right inside the list.</p>
                         <p data-lang="ja">在庫が少ないものは自動で買い物リストへ。通販サイトや他アプリで気になる商品を見つけたら、「共有」からそのままリストや在庫に追加でき、リスト内での商品画像検索にも対応します。</p>
-                        <p data-lang="ko">재고가 부족한 물건은 자동으로 장보기 목록에 모입니다. 쇼핑몰이나 다른 앱에서 사고 싶은 상품을 찾으면 공유 한 번으로 목록이나 재고에 바로 담고, 목록 안에서 상품 이미지도 검색해 가져올 수 있어요.</p>
+                        <p data-lang="ko">재고가 부족한 물건은 자동으로 쇼핑 목록에 모입니다. 쇼핑몰이나 다른 앱에서 사고 싶은 상품을 찾으면 공유 한 번으로 목록이나 재고에 바로 담고, 목록 안에서 상품 이미지도 검색해 가져올 수 있어요.</p>
                         <ul class="feature-list">
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">待補貨物品依安全存量自動彙整，採買完回到庫存</span><span data-lang="en">Low-stock items gathered automatically and returned to stock after purchase</span><span data-lang="ja">安全在庫をもとに自動でまとめ、購入後はそのまま在庫へ反映</span><span data-lang="ko">안전 재고 기준으로 자동 정리되고, 구매 후 바로 재고에 반영</span></li>
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">從其他 App 按「分享」，直接選擇加入購物清單或放進庫存</span><span data-lang="en">Share from other apps to add to your shopping list or save straight to stock</span><span data-lang="ja">他アプリの「共有」から買い物リストまたは在庫へ直接追加</span><span data-lang="ko">다른 앱에서 공유해 장보기 목록 또는 재고로 바로 추가</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">待補貨物品依安全庫存自動彙整，採買完回到庫存</span><span data-lang="en">Low-stock items gathered automatically and returned to stock after purchase</span><span data-lang="ja">安全在庫をもとに自動でまとめ、購入後はそのまま在庫へ反映</span><span data-lang="ko">안전 재고 기준으로 자동 정리되고, 구매 후 바로 재고에 반영</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">從其他 App 按「分享」，直接選擇加入購物清單或放進庫存</span><span data-lang="en">Share from other apps to add to your shopping list or save straight to stock</span><span data-lang="ja">他アプリの「共有」から買い物リストまたは在庫へ直接追加</span><span data-lang="ko">다른 앱에서 공유해 쇼핑 목록 또는 재고로 바로 추가</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">想到要買什麼可直接打字，或上網搜尋商品圖點一下帶進來</span><span data-lang="en">Type items anytime or search online product images to add in one tap</span><span data-lang="ja">思いついたらすぐ入力、ネットの商品画像検索からもワンタップで追加</span><span data-lang="ko">생각난 물건을 바로 입력하거나 온라인 상품 이미지를 검색해 한 번에 추가</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">記過價格的，清單可顯示預估金額與總額</span><span data-lang="en">Show estimated prices and a total for items with a recorded price</span><span data-lang="ja">価格を記録したものは、予想金額と合計をリストに表示できる</span><span data-lang="ko">가격을 기록한 물건은 목록에 예상 금액과 합계를 표시</span></li>
                         </ul>
                     </div>
                     <div class="share-visual-pair" aria-label="購物清單與其他 App 分享加入畫面">
@@ -2138,10 +2143,10 @@
                         <h3 data-lang="en">Remember where you bought it and what you paid</h3>
                         <h3 data-lang="ja">どこで買って、いくらだったかを記録</h3>
                         <h3 data-lang="ko">어디서 얼마에 샀는지, 나중에도 확인해요</h3>
-                        <p data-lang="zh">記下購買地點、金額、規格與數量，回查每筆購買。進階圖表呈現歷次單價與購買地點，補貨前可比較自己買過的價格。</p>
-                        <p data-lang="en">Keep the store, amount paid, size, and quantity for every purchase. Advanced charts show unit-price history and stores so you can compare your past prices before restocking.</p>
-                        <p data-lang="ja">購入先・金額・規格・数量を記録し、購入ごとに見返せます。詳細グラフで単価と購入先の履歴を確認し、買い足し前に比較できます。</p>
-                        <p data-lang="ko">구매처, 금액, 규격과 수량을 기록하고 구매 내역을 찾아봐요. 고급 차트로 단가와 구매처의 변화를 확인해 다음 구매 전에 비교할 수 있어요.</p>
+                        <p data-lang="zh">記下購買地點、金額、規格與數量，回查每筆購買。Lite 起還有圖表呈現歷次單價與購買地點，補貨前可比較自己買過的價格。</p>
+                        <p data-lang="en">Keep the store, amount paid, size, and quantity for every purchase. With Lite and above, charts show unit-price history and stores so you can compare your past prices before restocking.</p>
+                        <p data-lang="ja">購入先・金額・規格・数量を記録し、購入ごとに見返せます。Lite 以上ではグラフで単価と購入先の履歴を確認し、買い足し前に比較できます。</p>
+                        <p data-lang="ko">구매처, 금액, 규격과 수량을 기록하고 구매 내역을 찾아봐요. Lite부터는 차트로 지난 단가와 구매처를 확인해 다음 구매 전에 비교할 수 있어요.</p>
                     </div>
                     <div class="screen-pair">
                         <div class="phone-frame"><img src="assets/web/screenshots/zh-TW/58_purchase_compare.webp" data-screen="58_purchase_compare.webp" alt="購買地點、金額與歷史價格" width="720" height="1564" loading="lazy" decoding="async"></div>
@@ -2196,10 +2201,10 @@
                         <h3 data-lang="en">See what gets replaced late and where you spend</h3>
                         <h3 data-lang="ja">交換の遅れも、購入金額も振り返れる</h3>
                         <h3 data-lang="ko">자주 늦게 바꾸는 물건과 지출을 돌아봐요</h3>
-                        <p data-lang="zh">更換回顧整理準時與晚換的紀錄；購買花費按月份和物品呈現，回頭看哪些用品花得多。</p>
-                        <p data-lang="en">Review on-time and late replacements. See purchase spending by month and item to understand where your money goes.</p>
-                        <p data-lang="ja">交換の振り返りで、予定どおり・遅れた交換を確認。購入金額は月別・アイテム別に見返せます。</p>
-                        <p data-lang="ko">제때 교체했는지, 늦게 교체했는지 돌아보고 구매 지출을 월별·물품별로 확인할 수 있어요.</p>
+                        <p data-lang="zh">Lite 起可用。更換回顧整理準時與晚換的紀錄；購買花費按月份和物品呈現，回頭看哪些用品花得多。</p>
+                        <p data-lang="en">Available with Lite and above. Review on-time and late replacements. See purchase spending by month and item to understand where your money goes.</p>
+                        <p data-lang="ja">Lite 以上で使えます。交換の振り返りで、予定どおり・遅れた交換を確認。購入金額は月別・アイテム別に見返せます。</p>
+                        <p data-lang="ko">Lite부터 쓸 수 있어요. 제때 교체했는지, 늦게 교체했는지 돌아보고 구매 지출을 월별·물품별로 확인할 수 있어요.</p>
                     </div>
                     <div class="screen-pair">
                         <div class="phone-frame"><img src="assets/web/screenshots/zh-TW/59_advanced_review.webp" data-screen="59_advanced_review.webp" alt="更換回顧：準時與晚換" width="720" height="1564" loading="lazy" decoding="async"></div>
@@ -2223,7 +2228,7 @@
                         <p data-lang="ja">家族を作って招けば、誰がいるか、誰が補充したか、家に何があるかが同じ画面でわかります。補充と交換は家族の動きに残ります。</p>
                         <p data-lang="ko">가족을 만들고 초대하면, 누가 있는지, 누가 휴지를 보충했는지, 집에 무엇이 있는지를 한 화면에서 볼 수 있습니다. 보충과 교체는 가족 활동에 남습니다.</p>
                         <ul class="feature-list">
-                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">用邀請碼把家人加進來</span><span data-lang="en">Add people with an invite code</span><span data-lang="ja">招待コードで家族を追加</span><span data-lang="ko">초대 코드로 가족을 추가</span></li>
+                            <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">傳邀請連結或邀請碼，就能把家人加進來</span><span data-lang="en">Add people with an invite link or code</span><span data-lang="ja">招待リンクか招待コードを送って家族を追加</span><span data-lang="ko">초대 링크나 초대 코드를 보내 가족을 추가</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">成員列、家庭動態、物品清單在同一頁</span><span data-lang="en">Member row, Family Activity, and items on the same page</span><span data-lang="ja">メンバー・家族の動き・アイテムが同じページに</span><span data-lang="ko">구성원 줄, 가족 활동, 물건 목록이 한 페이지에</span></li>
                             <li><i data-lucide="check-circle-2"></i> <span data-lang="zh">補貨、更換會出現在家庭動態</span><span data-lang="en">Restocks and replacements show up in Family Activity</span><span data-lang="ja">補充と交換は家族の動きに残る</span><span data-lang="ko">보충과 교체는 가족 활동에 남습니다</span></li>
                         </ul>
@@ -2246,10 +2251,10 @@
                         <h2 data-lang="ja">作成・分類・閲覧が、もっと直感的に</h2>
                         <h2 data-lang="ko">만들기, 분류, 둘러보기가 더 직관적으로</h2>
                     </div>
-                    <p data-lang="zh">從照片、範本到空間分類，降低整理生活用品的成本。少一點手動輸入，多一點真正用得上的紀錄。</p>
-                    <p data-lang="en">Photos, templates, and room-based categories reduce the work of organizing household supplies, so records stay useful instead of tedious.</p>
-                    <p data-lang="ja">写真・テンプレート・場所別分類で、暮らしの用品を整理する手間を軽減。手入力は少なく、本当に使える記録を多く。</p>
-                    <p data-lang="ko">사진, 템플릿, 공간별 분류로 생활용품 정리에 드는 수고를 줄입니다. 수동 입력은 줄이고, 진짜 쓸모 있는 기록은 늘립니다.</p>
+                    <p data-lang="zh">從照片、範本到存放位置與分類，降低整理生活用品的成本。少一點手動輸入，多一點真正用得上的紀錄。</p>
+                    <p data-lang="en">Photos, templates, storage locations, and categories reduce the work of organizing household supplies, so records stay useful instead of tedious.</p>
+                    <p data-lang="ja">写真・テンプレート・保管場所・カテゴリで、暮らしの用品を整理する手間を軽減。手入力は少なく、本当に使える記録を多く。</p>
+                    <p data-lang="ko">사진, 템플릿, 보관 위치와 카테고리로 생활용품 정리에 드는 수고를 줄입니다. 수동 입력은 줄이고, 진짜 쓸모 있는 기록은 늘립니다.</p>
                 </div>
                 <div class="quick-grid organize-grid">
                     <article class="quick-card reveal" data-target="ai-capture">
@@ -2276,14 +2281,14 @@
                     </article>
                     <article class="quick-card reveal">
                         <div class="quick-icon"><i data-lucide="map-pin"></i></div>
-                        <h3 data-lang="zh">空間分類</h3>
-                        <h3 data-lang="en">Room Categories</h3>
-                        <h3 data-lang="ja">場所別の分類</h3>
-                        <h3 data-lang="ko">공간별 분류</h3>
-                        <p data-lang="zh">依客廳、廚房、衛浴、臥室等位置整理物品，分類底下還能再分子分類，想找東西或確認庫存都更清楚。</p>
-                        <p data-lang="en">Organize supplies by living room, kitchen, bathroom, bedroom, and other locations, and split categories further with subcategories.</p>
-                        <p data-lang="ja">リビング・キッチン・バス・寝室などの場所別にアイテムを整理し、カテゴリの中にサブカテゴリも作れます。探すときも在庫を確認するときも分かりやすくなります。</p>
-                        <p data-lang="ko">거실, 주방, 욕실, 침실 등 위치별로 물건을 정리하고 하위 카테고리로 더 나눌 수 있어, 찾을 때도 재고를 확인할 때도 더 명확합니다.</p>
+                        <h3 data-lang="zh">存放位置與分類</h3>
+                        <h3 data-lang="en">Locations &amp; Categories</h3>
+                        <h3 data-lang="ja">保管場所とカテゴリ</h3>
+                        <h3 data-lang="ko">보관 위치와 카테고리</h3>
+                        <p data-lang="zh">依客廳、廚房、衛浴、臥室等位置整理物品，Lite 起還能在分類底下再分子分類。家裡和公司的東西想分開記，也可以各建一個個人空間。</p>
+                        <p data-lang="en">Organize supplies by living room, kitchen, bathroom, bedroom, and other locations. With Lite and above, you can split categories further with subcategories. Keep home and work apart in separate personal spaces.</p>
+                        <p data-lang="ja">リビング・キッチン・バス・寝室などの場所別にアイテムを整理。Lite 以上ではカテゴリの中にサブカテゴリも作れます。自宅と職場のように分けたいときは、個人スペースを別々に作れます。</p>
+                        <p data-lang="ko">거실, 주방, 욕실, 침실 등 위치별로 물건을 정리하고, Lite부터는 하위 카테고리로 더 나눌 수 있어요. 집과 회사처럼 따로 관리하고 싶을 때는 개인 공간을 나눠 만들 수 있어요.</p>
                     </article>
                 </div>
                 <div class="ai-showcase reveal" id="ai-capture">
@@ -2431,7 +2436,7 @@
                         <p data-lang="zh">用量與備品分開管理，大包小包分規格，庫存偏低時整理成購物清單。</p>
                         <p data-lang="en">Keep usage amounts and spares separate, distinguish pack sizes, and add low-stock items to a shopping list.</p>
                         <p data-lang="ja">使用量と予備を分けて管理。サイズ違いを区別し、在庫が少ないものを買い物リストにまとめます。</p>
-                        <p data-lang="ko">사용량과 예비품을 나누고 크기별 규격을 구분해 재고가 부족한 물품을 장보기 목록으로 정리해요.</p>
+                        <p data-lang="ko">사용량과 예비품을 나누고 크기별 규격을 구분해 재고가 부족한 물품을 쇼핑 목록으로 정리해요.</p>
                     </article>
                     <article class="use-case-card reveal">
                         <i data-lucide="fan" aria-hidden="true"></i>
@@ -2576,7 +2581,7 @@
                         <div class="faq-answer" data-lang="zh">該換了吧（Swap It）是一款生活用品更換提醒 App，幫你追蹤牙刷、濾芯、隱形眼鏡等耗材的更換週期，並管理備品庫存與補貨購物清單。</div>
                         <div class="faq-answer" data-lang="en">Swap It is a household replacement reminder app that tracks the replacement cycles of items like toothbrushes, filters, and contact lenses, and manages your backup stock and shopping list.</div>
                         <div class="faq-answer" data-lang="ja">Swap It.は暮らしの用品の交換リマインダーアプリです。歯ブラシ・フィルター・コンタクトなどの交換サイクルを管理し、ストックや買い物リストもまとめて管理できます。</div>
-                        <div class="faq-answer" data-lang="ko">Swap It.은 생활용품 교체 알림 앱입니다. 칫솔, 필터, 콘택트렌즈 같은 소모품의 교체 주기를 추적하고 비품 재고와 보충 장보기 목록을 관리해 줍니다.</div>
+                        <div class="faq-answer" data-lang="ko">Swap It.은 생활용품 교체 알림 앱입니다. 칫솔, 필터, 콘택트렌즈 같은 소모품의 교체 주기를 추적하고 비품 재고와 보충 쇼핑 목록을 관리해 줍니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="zh">該換了吧可以提醒哪些東西要更換？</span><span data-lang="en">What can it remind me to replace?</span><span data-lang="ja">どんなものの交換を知らせてくれますか？</span><span data-lang="ko">어떤 물건의 교체를 알려주나요?</span></summary>
@@ -2597,21 +2602,21 @@
                         <div class="faq-answer" data-lang="zh">它不是一般待辦清單，而是用「物況」管理生活用品——正常使用中、快到期、今天該換、庫存不足都一目了然，還能追蹤備品數量、低庫存補貨與購物清單。</div>
                         <div class="faq-answer" data-lang="en">It is not a generic to-do list. It organizes supplies by status—active, due soon, due today, or low on stock—and tracks backup quantities, restock alerts, and a shopping list.</div>
                         <div class="faq-answer" data-lang="ja">一般的なToDoリストではなく、「ものの状態」で暮らしの用品を管理します。使用中・期限間近・今日交換・在庫不足がひと目で分かり、ストック数や買い足し、買い物リストまで追えます。</div>
-                        <div class="faq-answer" data-lang="ko">일반 할 일 목록이 아니라 "물건 상태"로 생활용품을 관리합니다. 사용 중, 기한 임박, 오늘 교체, 재고 부족이 한눈에 보이고 비품 수량, 보충, 장보기 목록까지 챙길 수 있습니다.</div>
+                        <div class="faq-answer" data-lang="ko">일반 할 일 목록이 아니라 "물건 상태"로 생활용품을 관리합니다. 사용 중, 기한 임박, 오늘 교체, 재고 부족이 한눈에 보이고 비품 수량, 보충, 쇼핑 목록까지 챙길 수 있습니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="zh">備品快用完時會提醒我補貨嗎？</span><span data-lang="en">Will it remind me to restock?</span><span data-lang="ja">ストックが少なくなったら買い足しを知らせてくれますか？</span><span data-lang="ko">비품이 떨어질 때 보충을 알려주나요?</span></summary>
-                        <div class="faq-answer" data-lang="zh">會。當備品低於你設定的安全存量，App 會提醒你該補貨，並把待補物品整理成出門購物清單。</div>
+                        <div class="faq-answer" data-lang="zh">會。當備品低於你設定的安全庫存，App 會提醒你該補貨，並把待補物品整理成出門購物清單。</div>
                         <div class="faq-answer" data-lang="en">Yes. When backup stock falls below the safety level you set, Swap It reminds you to restock and turns those items into a shopping list.</div>
                         <div class="faq-answer" data-lang="ja">はい。ストックが設定した安全在庫を下回ると、買い足しをお知らせし、必要なものを買い物リストにまとめます。</div>
-                        <div class="faq-answer" data-lang="ko">네. 비품이 설정한 안전 재고 아래로 떨어지면 보충할 때를 알려주고, 필요한 물건을 장보기 목록으로 정리해 줍니다.</div>
+                        <div class="faq-answer" data-lang="ko">네. 비품이 설정한 안전 재고 아래로 떨어지면 보충할 때를 알려주고, 필요한 물건을 쇼핑 목록으로 정리해 줍니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="zh">可以追蹤保健食品、藥品這類會慢慢用完的東西嗎？</span><span data-lang="en">Can it track things that run out gradually, like supplements or medicine?</span><span data-lang="ja">サプリや薬のように少しずつ減るものも管理できますか？</span><span data-lang="ko">영양제나 약처럼 조금씩 줄어드는 것도 추적할 수 있나요?</span></summary>
-                        <div class="faq-answer" data-lang="zh">可以。記錄剩餘量後，App 會依使用頻率估算消耗，保健食品、藥品、清潔劑快用完前主動提醒，不必每天手動清點。</div>
-                        <div class="faq-answer" data-lang="en">Yes. Record the remaining amount and Swap It estimates consumption from your pace, reminding you before supplements, medicine, or cleaners run out.</div>
-                        <div class="faq-answer" data-lang="ja">できます。残量を記録すれば使用ペースから消費を推定し、サプリ・薬・洗剤がなくなる前にお知らせ。毎日手で数える必要はありません。</div>
-                        <div class="faq-answer" data-lang="ko">가능합니다. 남은 양을 기록하면 사용 빈도로 소비를 추정해, 영양제·약·세제가 떨어지기 전에 알려줍니다. 매일 직접 셀 필요가 없어요.</div>
+                        <div class="faq-answer" data-lang="zh">可以。填好剩餘量，再設定使用頻率（多久用多少），App 就會自動估算還剩多少，保健食品、藥品、清潔劑快用完前主動提醒，不必每天手動清點。</div>
+                        <div class="faq-answer" data-lang="en">Yes. Enter the remaining amount and set how much you use and how often. Swap It then estimates what's left and reminds you before supplements, medicine, or cleaners run out.</div>
+                        <div class="faq-answer" data-lang="ja">できます。残量を入力し、どのくらいの頻度でどれだけ使うかを設定すれば、残りを自動で推定し、サプリ・薬・洗剤がなくなる前にお知らせ。毎日手で数える必要はありません。</div>
+                        <div class="faq-answer" data-lang="ko">가능합니다. 남은 양을 입력하고 얼마나 자주, 얼마나 쓰는지 설정하면 남은 양을 자동으로 추정해, 영양제·약·세제가 떨어지기 전에 알려줍니다. 매일 직접 셀 필요가 없습니다.</div>
                     </details>
                     <details class="faq-item">
                         <summary><span data-lang="zh">可以跟家人一起記嗎？</span><span data-lang="en">Can we keep track together as a family?</span><span data-lang="ja">家族で一緒に記録できますか？</span><span data-lang="ko">가족과 함께 기록할 수 있나요?</span></summary>
@@ -2718,7 +2723,7 @@
             ko: {
                 title: "Swap It. | 식품 기한·생활용품 교체 알림·재고 관리",
                 description: "식품의 유통기한·소비기한, 냉장고 식재료와 화장품의 개봉 후 사용기한을 기록해요. 칫솔과 필터의 교체 주기, 예비품 재고와 구매 내역을 가족과 함께 관리하세요.",
-                keywords: "Swap It, 교체 알림 앱, 재고 관리 앱, 보충 알림, 장보기 목록, 생활용품 관리, 사용량 추적",
+                keywords: "Swap It, 교체 알림 앱, 재고 관리 앱, 보충 알림, 쇼핑 목록, 생활용품 관리, 사용량 추적",
                 ogTitle: "Swap It. — 교체할 때도, 보충할 때도 잊지 않게",
                 ogDescription: "식품의 유통기한·소비기한, 냉장고 식재료와 화장품의 개봉 후 사용기한을 기록해요. 칫솔과 필터의 교체 주기, 예비품 재고와 구매 내역을 가족과 함께 관리하세요.",
                 imageAlt: "Swap It. 앱 화면과 기능 미리보기"
