@@ -1,203 +1,51 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
+<!doctype html>
+<html lang="zh-Hant-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NumFusion 數字融合 — 免費下載 | Sheep Beans Games</title>
-    <meta name="description" content="NumFusion 數字融合 — 放置數字卡牌觸發連鎖反應！免費益智策略遊戲，現在就到 App Store 下載。">
-    <meta name="apple-itunes-app" content="app-id=6756245734">
-    <link rel="canonical" href="https://sheepbeansgames.cc/download/">
-
-    <!-- Open Graph / Facebook / LINE -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sheepbeansgames.cc/download/">
-    <meta property="og:title" content="NumFusion 數字融合 — 免費益智策略遊戲">
-    <meta property="og:description" content="放置數字卡牌，觸發連鎖反應！3x3 到 5x5 棋盤、50+ 成就挑戰。App Store 免費下載 🎮">
-    <meta property="og:image" content="https://sheepbeansgames.cc/images/icon-numfusion.png">
-    <meta property="og:image:width" content="512">
-    <meta property="og:image:height" content="512">
-    <meta property="og:locale" content="zh_TW">
-    <meta property="og:site_name" content="Sheep Beans Games">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="NumFusion 數字融合 — 免費益智策略遊戲">
-    <meta name="twitter:description" content="放置數字卡牌，觸發連鎖反應！App Store 免費下載">
-    <meta name="twitter:image" content="https://sheepbeansgames.cc/images/icon-numfusion.png">
-
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background: #0a0a0a;
-            color: #fff;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            overflow: hidden;
-        }
-
-        .bg-glow {
-            position: fixed;
-            width: 300px;
-            height: 300px;
-            border-radius: 50%;
-            filter: blur(120px);
-            opacity: 0.15;
-            pointer-events: none;
-        }
-
-        .bg-glow-1 {
-            top: -80px;
-            right: -80px;
-            background: #4fc3f7;
-        }
-
-        .bg-glow-2 {
-            bottom: -80px;
-            left: -80px;
-            background: #ff6ec7;
-        }
-
-        .container {
-            text-align: center;
-            padding: 2rem;
-            max-width: 420px;
-            animation: fadeUp 0.6s ease-out;
-        }
-
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .app-icon {
-            width: 120px;
-            height: 120px;
-            border-radius: 26px;
-            box-shadow: 0 8px 40px rgba(79, 195, 247, 0.3);
-            animation: float 3s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-8px); }
-        }
-
-        .app-name {
-            font-size: 1.75rem;
-            font-weight: 700;
-            margin-top: 1.25rem;
-            letter-spacing: -0.02em;
-        }
-
-        .app-tagline {
-            color: #aaa;
-            font-size: 0.95rem;
-            margin-top: 0.5rem;
-            line-height: 1.5;
-        }
-
-        .badges {
-            display: flex;
-            gap: 0.5rem;
-            justify-content: center;
-            margin-top: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .badge {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 20px;
-            padding: 0.3rem 0.75rem;
-            font-size: 0.8rem;
-            color: #ccc;
-        }
-
-        .download-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            margin-top: 1.75rem;
-            padding: 0.9rem 2rem;
-            background: #fff;
-            color: #000;
-            text-decoration: none;
-            border-radius: 14px;
-            font-size: 1.05rem;
-            font-weight: 600;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .download-btn:hover {
-            transform: scale(1.04);
-            box-shadow: 0 4px 24px rgba(255, 255, 255, 0.15);
-        }
-
-        .download-btn svg {
-            width: 22px;
-            height: 22px;
-        }
-
-        .redirect-hint {
-            margin-top: 1.25rem;
-            font-size: 0.85rem;
-            color: #666;
-        }
-
-        .redirect-hint a {
-            color: #4fc3f7;
-            text-decoration: none;
-        }
-
-        .redirect-hint a:hover {
-            text-decoration: underline;
-        }
-
-        .studio {
-            margin-top: 2rem;
-            font-size: 0.8rem;
-            color: #555;
-        }
-    </style>
-
-    <script>
-        // Delay redirect 2s so users can see the page
-        setTimeout(function() {
-            window.location.href = 'https://apps.apple.com/app/id6756245734';
-        }, 2000);
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumFusion | Download</title>
+<meta name="description" content="一樣的放一起，數字就加一。五種玩法、解謎和每週競賽，免費下載。">
+<meta name="apple-itunes-app" content="app-id=6756245734">
+<link rel="canonical" href="https://sheepbeansgames.cc/download/">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sheep Beans Games">
+<meta property="og:title" content="NumFusion">
+<meta property="og:description" content="一樣的放一起，數字就加一。五種玩法、解謎和每週競賽，免費下載。">
+<meta property="og:image" content="https://sheepbeansgames.cc/assets/numfusion/og-zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e9d3c6">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/numfusion/img/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/numfusion/img/icon-180.png">
+<link rel="stylesheet" href="/assets/numfusion/site.css?v=2.0.0">
+<style>@font-face{font-family:Head-zh;src:url(/assets/numfusion/fonts/head-zh.woff2) format("woff2");font-weight:100 900;font-display:swap}h1:lang(zh){font-family:Cut,Head-zh,var(--body)!important}@font-face{font-family:Head-ja;src:url(/assets/numfusion/fonts/head-ja.woff2) format("woff2");font-weight:100 900;font-display:swap}h1:lang(ja){font-family:Cut,Head-ja,var(--body)!important}@font-face{font-family:Head-ko;src:url(/assets/numfusion/fonts/head-ko.woff2) format("woff2");font-weight:100 900;font-display:swap}h1:lang(ko){font-family:Cut,Head-ko,var(--body)!important}</style>
 </head>
-<body>
-    <div class="bg-glow bg-glow-1"></div>
-    <div class="bg-glow bg-glow-2"></div>
-
-    <div class="container">
-        <img src="/images/icon-numfusion.png" alt="NumFusion" class="app-icon">
-
-        <h1 class="app-name">NumFusion 數字融合</h1>
-        <p class="app-tagline">放置數字卡牌，觸發連鎖反應<br>挑戰你的邏輯思維！</p>
-
-        <div class="badges">
-            <span class="badge">免費</span>
-            <span class="badge">益智策略</span>
-            <span class="badge">離線可玩</span>
-            <span class="badge">中／英／日／韓</span>
-        </div>
-
-        <a href="https://apps.apple.com/app/id6756245734" class="download-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-            </svg>
-            在 App Store 下載
-        </a>
-
-        <p class="redirect-hint">2 秒後自動前往 App Store⋯ <a href="https://apps.apple.com/app/id6756245734">立即前往</a></p>
-
-        <p class="studio">Sheep Beans Games</p>
-    </div>
+<body class="one">
+<main class="hero">
+<div class="sun"></div><img class="hill" src="/assets/numfusion/img/hill-day.svg" alt="" width="1920" height="420">
+<div class="wrap">
+<img class="icon" src="/assets/numfusion/img/icon.webp" alt="NumFusion" width="360" height="360">
+<h1>NumFusion</h1>
+<p class="lead" data-t="desk">選你的手機，或用手機掃一下。</p>
+<div class="stores"><a class="store" href="https://apps.apple.com/app/id6756245734"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=com.sheepbeansgames.numfusion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zM14.8 13l2.6 2.6-11.6 6.6L14.8 13zm3.6-3.5 3 1.7c.8.5.8 1.2 0 1.7l-3 1.7L15.8 12l2.6-2.5zM5.800 1.800l11.6 6.600L14.800 11 5.800 1.800z"/></svg>Google Play</a></div>
+<div class="qr"><img src="/assets/numfusion/img/qr.svg" alt="" width="148" height="148"></div>
+</div>
+</main>
+<script>
+const T={"zh": {"title": "正在帶你去商店", "text": "沒有自動打開的話，點下面這個。", "desk": "選你的手機，或用手機掃一下。", "levels": {}}, "en": {"title": "Taking you to the store", "text": "If it doesn't open, tap below.", "desk": "Pick your phone, or scan with it.", "levels": {}}, "ja": {"title": "ストアを開いています", "text": "開かないときは、下のボタンをタップしてください。", "desk": "お使いのスマホを選ぶか、スマホで読み取ってください。", "levels": {}}, "ko": {"title": "스토어로 이동하고 있어요", "text": "열리지 않으면 아래 버튼을 누르세요.", "desk": "사용하는 휴대폰을 고르거나 휴대폰으로 스캔하세요.", "levels": {}}},m=(navigator.languages?.[0]||navigator.language||'zh').toLowerCase().slice(0,2),L=['zh','ja','ko'].includes(m)?m:'en',t=T[L];
+document.documentElement.lang={zh:'zh-Hant-TW',en:'en',ja:'ja',ko:'ko'}[L];
+document.querySelectorAll('[data-t]').forEach(n=>{n.textContent=t[n.dataset.t]});
+const phone=/iPhone|iPad|iPod/.test(navigator.userAgent)?'apple':/Android/.test(navigator.userAgent)?'google':'';
+document.querySelectorAll('.store').forEach((n,i)=>{if(phone&&(phone==='apple')!==(i===0))n.hidden=true});
+const more=document.querySelector('.more');if(more)more.href={zh:'/numfusion',en:'/en/numfusion',ja:'/ja/numfusion',ko:'/ko/numfusion'}[L];
+if(phone){
+  document.querySelector('h1').textContent=t.title;
+  document.querySelector('.lead').textContent=t.text;
+  document.querySelector('.qr').hidden=true;
+  setTimeout(()=>{location.href=document.querySelector('.store:not([hidden])').href},700);
+}
+</script>
 </body>
 </html>

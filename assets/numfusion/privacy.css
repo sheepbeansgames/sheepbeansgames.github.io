@@ -1,0 +1,25 @@
+/* 隱私權頁換成跟 NumFusion 官網同一套外觀，內容照原本的 */
+@font-face{font-family:Cut;src:url(fonts/cut.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0020-007E}
+@font-face{font-family:Head;src:url(fonts/head-zh.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--color-bg:#fbf6ec;--color-surface:#fff;--color-primary:#a5482b;--color-primary-light:#a5482b;--color-secondary:#a5482b;--color-accent:#a5482b;--color-text:#2c2732;--color-text-muted:#5f525a;--font-display:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;--font-body:var(--font-display);--shadow-glow:none;--shadow-card:none}
+body{line-height:1.8}
+body::before{background:linear-gradient(#e9d3c6,#e2bfab 420px,#fbf6ec 420px);position:absolute;height:100%}
+header{background:none;border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+header img,.logo img{filter:none}
+nav a{color:var(--color-text)}
+.lang-switch{background:rgba(251,246,236,.75);border:0;border-radius:99px}
+.lang-btn{border-radius:99px;color:var(--color-text)}
+.lang-btn.active{background:#2c2732;color:#fbf6ec}
+.page-title{font-family:Cut,Head,var(--font-body);background:none;-webkit-text-fill-color:currentColor;color:#2c2732;line-height:1.25}
+.last-updated{background:#fbf6ec;border:0;color:#5f525a}
+.content{background:#fff;border:0;border-radius:28px;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 18px 50px rgba(88,48,38,.12)}
+.content h2,.content h3{color:#2c2732}
+.content h2{border-left-color:#a5482b}
+.content strong{color:#2c2732}
+.content a{color:#a5482b;text-underline-offset:4px}
+footer{background:#1d1a2c;border-top:0;color:#cbc2d0}
+footer a{color:#cbc2d0}
+.contact-box{background:#fbf6ec;border:0}
+.contact-box::before{display:none}
+.content .email-link{color:#fff;box-shadow:none}
+.footer-copyright{color:#cbc2d0;opacity:1}
