@@ -1,16 +1,22 @@
 /* NumFusion 官網。顏色與形狀都取自遊戲：從傍晚的山坡一路捲到天黑 */
-@font-face{font-family:Cut;src:url(fonts/cut.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0020-007E,U+00D7,U+2018-201D}
+@font-face{font-family:Cut;src:url(fonts/cut.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+011E-011F,U+0130-0131,U+0152-0153,U+015E-015F,U+2013-2014,U+2018-201E,U+2026,U+2039-203A}
 :root{
   --sky1:#e9d3c6;--sky2:#e2bfab;--sun:#f3ddb9;--ground:#b08b82;--seat:#cbaea3;
   --paper:#f5eee4;--cream:#fbf6ec;--ink:#2c2732;--soft:#5f525a;--rust:#a5482b;--mark:#edc4a8;
   --night:#242338;--night2:#3b3650;--deep:#1d1a2c;--moon:#ebd9b4;--mist:#cbc2d0;
   --gut:clamp(20px,5.2vw,72px);--max:1160px;
-  --body:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --head:Cut,Head,var(--body);
   color-scheme:light;
 }
-:lang(en){--body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+:lang(zh){--body:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+:lang(zh-Hans){--body:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
 :lang(ja){--body:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
 :lang(ko){--body:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+:lang(th){--body:-apple-system,BlinkMacSystemFont,"Thonburi","Noto Sans Thai","Leelawadee UI",sans-serif}
+/* 遊戲的字沒有越南文的聲調，整句都用另一套；土耳其文的 fi 連起來會分不出 i 和 ı */
+:lang(vi){--head:Head,var(--body)}
+:lang(tr){font-variant-ligatures:no-common-ligatures}
 :lang(ja){word-break:auto-phrase}
 :lang(ko){word-break:keep-all}
 *{box-sizing:border-box}
@@ -21,12 +27,15 @@ a{color:inherit}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
 h1,h2,h3,p,ul,ol{margin:0;padding:0}
 ul,ol{list-style:none}
-h2,h3,.nick{font-family:Cut,Head,var(--body);font-weight:900;text-wrap:balance}
+h2,h3,.nick{font-family:var(--head);font-weight:900;text-wrap:balance}
 h2{font-size:clamp(32px,4.5vw,58px);line-height:1.24;letter-spacing:.01em}
 h2 span{display:block}
 h2 span+span{color:var(--rust)}
 h2 span+span b{font-weight:inherit;background:linear-gradient(transparent 68%,var(--mark) 68%,var(--mark) 92%,transparent 92%)}
 :lang(en) h2{font-size:clamp(34px,4.7vw,62px);line-height:1.12}
+:is(:lang(de),:lang(fr),:lang(es),:lang(pt),:lang(it),:lang(id),:lang(tr)) h2{font-size:clamp(32px,4.4vw,58px);line-height:1.14}
+:lang(vi) h2{font-size:clamp(28px,3.9vw,51px);line-height:1.28}
+:lang(th) h2{font-size:clamp(28px,3.8vw,49px);line-height:1.42}
 :lang(ja) h2{font-size:clamp(28px,4vw,51px)}
 :lang(ko) h2{font-size:clamp(30px,4.2vw,54px)}
 :focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:6px}
@@ -44,8 +53,13 @@ h2 span+span b{font-weight:inherit;background:linear-gradient(transparent 68%,va
 .jump{display:flex;gap:clamp(14px,2vw,28px)}
 .jump a{text-decoration:none;font-size:15px;font-weight:600}
 .jump a:hover{text-decoration:underline;text-underline-offset:5px}
-.lang{display:flex;background:rgba(251,246,236,.75);border-radius:99px;padding:4px}
-.lang a{min-width:38px;text-align:center;padding:4px 8px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:600;line-height:1.6}
+.lang{position:relative}
+.lang summary{display:flex;align-items:center;gap:7px;min-height:38px;padding:0 15px 0 11px;border-radius:99px;background:rgba(251,246,236,.75);font-size:14.5px;font-weight:600;white-space:nowrap;list-style:none;cursor:pointer}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
+.lang ul{position:absolute;right:0;top:calc(100% + 10px);display:grid;grid-template-columns:repeat(2,minmax(max-content,1fr));gap:2px;padding:10px;border-radius:20px;background:var(--cream);box-shadow:0 14px 44px rgba(58,36,48,.26)}
+.lang li a{display:block;padding:8px 16px;border-radius:12px;font-size:15px;font-weight:600;white-space:nowrap;text-decoration:none}
+.lang a:hover{background:#ece1d5}
 .lang a[aria-current]{background:var(--ink);color:var(--cream)}
 .bar .get{background:var(--rust);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-radius:99px;padding:7px 19px;white-space:nowrap}
 .hint{position:relative;z-index:21;background:var(--ink);color:var(--cream);display:flex;justify-content:center;align-items:center;gap:14px;padding:9px 52px;font-size:15px}
@@ -70,7 +84,7 @@ h1{font-size:inherit;font-weight:inherit;line-height:1}
 
 /* 桌上只剩一個位子 */
 .demo{--c:clamp(84px,9.6vw,128px);justify-self:center;width:max-content;max-width:100%}
-.ask{font-weight:600;font-size:17px;line-height:1.5;text-align:center;min-height:3em;display:flex;align-items:flex-end;justify-content:center;padding-bottom:14px;max-width:calc(var(--c)*3.3);margin-inline:auto;text-wrap:balance}
+.ask{font-weight:600;font-size:17px;line-height:1.5;text-align:center;min-height:calc(3em + 14px);display:flex;align-items:flex-end;justify-content:center;padding-bottom:14px;max-width:calc(var(--c)*3.3);margin-inline:auto;text-wrap:balance}
 .board{position:relative;display:grid;grid-template-columns:repeat(3,var(--c));gap:calc(var(--c)*.08)}
 .cell{position:relative;aspect-ratio:80/112;border-radius:calc(var(--c)*.085);background:rgba(176,139,130,.5)}
 .cell img,.hand img{width:100%;height:100%;filter:drop-shadow(0 calc(var(--c)*.03) calc(var(--c)*.045) rgba(58,36,48,.26))}
@@ -96,7 +110,7 @@ h1{font-size:inherit;font-weight:inherit;line-height:1}
 .sums .pile img+img{margin-left:calc(var(--w)*-.36)}
 .sums .to{text-align:center;color:var(--rust);font-size:26px;line-height:1}
 .sums small{font-size:clamp(15px,1.25vw,17px);line-height:1.5;color:var(--soft);padding-left:calc(var(--w)*.34);white-space:nowrap}
-.sums small b{display:block;font:900 clamp(21px,2vw,28px)/1.25 Cut,Head,var(--body);color:var(--ink)}
+.sums small b{display:block;font:900 clamp(21px,2vw,28px)/1.25 var(--head);color:var(--ink)}
 .s{display:inline-block;text-wrap:balance}
 .row{margin-top:clamp(64px,8vw,112px)}
 .row h3{font-size:clamp(23px,2.6vw,34px);line-height:1.35;text-align:center;padding-inline:var(--gut)}
@@ -127,6 +141,8 @@ h1{font-size:inherit;font-weight:inherit;line-height:1}
 .panel{background:var(--cream);border-radius:30px;padding:clamp(28px,3.6vw,52px) clamp(22px,3.2vw,46px) 0;overflow:hidden;display:flex;flex-direction:column}
 .panel h2{font-size:clamp(28px,2.9vw,40px)}
 :lang(en) .panel h2{font-size:clamp(29px,3vw,42px)}
+:is(:lang(de),:lang(fr),:lang(es),:lang(pt),:lang(it),:lang(id),:lang(tr)) .panel h2{font-size:clamp(27px,2.7vw,38px)}
+:is(:lang(vi),:lang(th)) .panel h2{font-size:clamp(25px,2.4vw,33px)}
 :lang(ja) .panel h2{font-size:clamp(25px,2.5vw,34px)}
 :lang(ko) .panel h2{font-size:clamp(25px,2.4vw,33px)}
 .panel .text{font-size:16.5px;margin-top:12px}
@@ -192,7 +208,7 @@ footer small{font-size:14px;width:100%;opacity:.8}
 .one .sun{left:50%;translate:-50% 0;top:-60px;width:clamp(400px,58vw,680px)}
 .one .wrap{display:block;text-align:center;max-width:620px;width:100%}
 .one .icon{width:84px;height:84px;border-radius:22.5%;margin:0 auto 20px;box-shadow:0 10px 26px rgba(80,40,24,.2)}
-.one h1{font:900 clamp(29px,5.4vw,44px)/1.3 Cut,Head,var(--body);text-wrap:balance}
+.one h1{font:900 clamp(29px,5.4vw,44px)/1.3 var(--head);text-wrap:balance}
 .one .lead{font-weight:400;font-size:18px;line-height:1.7;margin-top:10px}
 .one .stores{justify-content:center}
 .stars{display:flex;justify-content:center;gap:8px;margin:20px 0 0}
@@ -232,7 +248,12 @@ footer small{font-size:14px;width:100%;opacity:.8}
 @media (max-width:520px){
   .studio span{display:none}
   .bar .wrap{gap:10px}
-  .lang a{min-width:34px;padding-inline:6px}
+  .bar .wrap{position:relative}
+  .lang{position:static}
+  .lang summary{width:42px;min-height:42px;padding:0;justify-content:center}
+  .lang summary span{display:none}
+  .lang ul{left:var(--gut);right:var(--gut);top:100%;grid-template-columns:1fr 1fr}
+  .lang li a{padding:9px 12px;white-space:normal}
   .bar .get{padding-inline:15px}
   .store{padding:12px 19px;font-size:16px}
   .panel{border-radius:24px}

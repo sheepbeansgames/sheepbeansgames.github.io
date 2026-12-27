@@ -1,5 +1,8 @@
-cut.woff2       NumFusion Cut，由 Londrina Solid 改作 © 2011 The Londrina Solid Authors
-head-zh.woff2   Chiron GoRound TC（昭源環方），只留標題用到的字
-head-ja.woff2   Zen Maru Gothic，只留標題用到的字
-head-ko.woff2   Jua，只留標題用到的字
+cut.woff2          NumFusion Cut，由 Londrina Solid 改作 © 2011 The Londrina Solid Authors；另補土耳其文的 ı İ ş Ş ğ Ğ
+head-zh.woff2      Chiron GoRound TC（昭源環方），只留標題用到的字
+head-zh-hans.woff2 Chiron GoRound TC（昭源環方），只留標題用到的字
+head-ja.woff2      Zen Maru Gothic，只留標題用到的字
+head-ko.woff2      Jua，只留標題用到的字
+head-th.woff2      Kanit，只留標題用到的字
+head-vi.woff2      Protest Strike，只留標題用到的字
 以上都採 SIL Open Font License 1.1：https://openfontlicense.org

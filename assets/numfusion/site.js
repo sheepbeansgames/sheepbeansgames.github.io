@@ -95,15 +95,22 @@
     clips.forEach((v) => seen.observe(v));
   }
 
+  // 語言選單：點旁邊或按 Esc 就收起來
+  const menu = $('.lang');
+  if (menu) {
+    addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; $('summary', menu).focus(); } });
+  }
+
   // App 分享出去的都是中文這一頁，看不懂中文的人給他自己的語言。不自動轉走，搜尋引擎才讀得到每一頁
   const hint = $('.hint');
   if (hint) {
-    const mine = (navigator.languages?.[0] || navigator.language || '').toLowerCase().slice(0, 2);
-    const want = ['zh', 'ja', 'ko'].includes(mine) ? mine : 'en';
+    const want = nfLang(); // 頁面開頭那一小段，每種頁共用
     let closed = false;
     try { closed = localStorage.getItem('nf-lang-hint') === 'off'; } catch { /* 無痕模式存不了就每次都問 */ }
     const link = $(`a[data-lang="${want}"]`, hint);
-    if (link && !closed && want !== document.documentElement.lang.slice(0, 2)) {
+    // 提醒裡沒有這一頁自己的語言，找得到連結就代表開錯語言了
+    if (link && !closed) {
       link.hidden = false;
       hint.hidden = false;
       $$('button', hint).forEach((b) => { b.hidden = b.dataset.lang !== want; });
