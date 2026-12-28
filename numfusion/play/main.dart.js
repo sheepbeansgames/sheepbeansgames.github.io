@@ -135395,14 +135395,14 @@ gwQ(){return"Cartes restantes"},
 gm7(){return"Toutes les cartes sont pos\xe9es !"},
 mf(a){return"Plus de place, il restait "+a+" cartes"},
 md(a){return"Plus grand animal : "+a},
-m8(a,b){return"Le maximum est "+a+". Il te manque "+b+" points."},
+m8(a,b){return"Le maximum est "+a+". Il vous manque "+b+" points."},
 gmc(){return"Parfait ! Impossible de faire mieux avec ces cartes."},
 gme(){return"Rejouer"},
 gm6(){return"D\xe9fier un ami"},
 gm9(){return"Envie de continuer ?"},
-gma(){return"Tu connais ces cartes par c\u0153ur. Dans l\u2019app, chaque partie est diff\xe9rente."},
+gma(){return"Vous connaissez ces cartes par c\u0153ur. Dans l\u2019app, chaque partie est diff\xe9rente."},
 gmb(){return"Des animaux et des plateaux plus grands, gratuitement"},
-wR(a,b){return"M\xeames cartes, m\xeame ordre. J\u2019ai fait "+a+". \xc0 toi : "+b}}
+wR(a,b){return"M\xeames cartes, m\xeame ordre. J\u2019ai fait "+a+". \xc0 vous : "+b}}
 A.a1w.prototype={
 gqC(){return"NumFusion"},
 gkz(){return"Pengaturan"},
