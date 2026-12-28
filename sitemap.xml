@@ -13,86 +13,98 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/en/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://sheepbeansgames.cc/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/zh-hans/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/en</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/ja/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/tw</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/ko/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/cn</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/de/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/ja</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/fr/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/ko</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/es/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/de</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/pt/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/fr</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/it/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/es</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/th/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/pt</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/id/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/it</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/vi/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/th</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sheepbeansgames.cc/tr/numfusion</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://sheepbeansgames.cc/numfusion/id</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sheepbeansgames.cc/numfusion/vi</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sheepbeansgames.cc/numfusion/tr</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sheepbeansgames.cc/numfusion/play/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

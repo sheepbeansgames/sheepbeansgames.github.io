@@ -1,0 +1,35 @@
+{
+  "ads": {
+    "disabled": false,
+    "banner": {
+      "enabled": true,
+      "placements": ["menu", "gridSelection", "gameOver"],
+      "refreshSec": 60
+    },
+    "interstitial": {
+      "enabled": true,
+      "cooldownSec": 120,
+      "maxPerSession": 5,
+      "triggers": ["stage_end", "game_end"],
+      "gameEndFrequency": 3
+    },
+    "rewarded": {
+      "enabled": true,
+      "dailyLimit": 8,
+      "rewards": {
+        "extra_life": 1,
+        "double_coin": 50,
+        "watch_ad_reward": 25
+      }
+    }
+  },
+  "billing": {
+    "products": [
+      { "id": "com.sheepbeansgames.numfusion.points150", "type": "consumable", "iosEnabled": true, "androidEnabled": true, "points": 150 },
+      { "id": "com.sheepbeansgames.numfusion.points500", "type": "consumable", "iosEnabled": true, "androidEnabled": true, "points": 500 },
+      { "id": "com.sheepbeansgames.numfusion.points900", "type": "consumable", "iosEnabled": true, "androidEnabled": true, "points": 900 },
+      { "id": "com.sheepbeansgames.numfusion.fullversion", "type": "non_consumable", "iosEnabled": true, "androidEnabled": true },
+      { "id": "com.sheepbeansgames.numfusion.removeads", "type": "non_consumable", "iosEnabled": true, "androidEnabled": true }
+    ]
+  }
+}

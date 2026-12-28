@@ -1,3 +1,7 @@
+# 2.0 之前的英文頁
+/en/numfusion /numfusion/en 301
+/en/numfusion.html /numfusion/en 301
+
 # App 分享解謎的連結 /puzzle/<題目代碼> 都給 puzzle-share.html，網址不變。
 # 目的地不能放在 /puzzle/ 底下，會被當成無限迴圈忽略，整頁變成 404，LINE 也抓不到預覽圖。
 /puzzle /puzzle/ 308

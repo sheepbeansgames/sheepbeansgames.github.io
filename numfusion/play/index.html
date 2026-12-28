@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="/numfusion/play/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>NumFusion</title>
+<meta name="description" content="這副牌最高 414 分，你能拿幾分？ 點開就能玩一局，不用下載。Play one round right here, no download.">
+<link rel="canonical" href="https://sheepbeansgames.cc/numfusion/play/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NumFusion">
+<meta property="og:url" content="https://sheepbeansgames.cc/numfusion/play/">
+<meta property="og:title" content="這副牌最高 414 分，你能拿幾分？">
+<meta property="og:description" content="點開就能玩一局，不用下載。Play one round right here, no download.">
+<meta property="og:image" content="https://sheepbeansgames.cc/assets/numfusion/og-play.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eadacf">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#352c38">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/numfusion/img/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/numfusion/img/icon-180.png">
+<style>
+html,body{height:100%;margin:0;background:#dfc9bd}
+#wait{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:linear-gradient(#eadacf,#dfc9bd 50%,#d6bbaf);transition:opacity .3s;font:600 17px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#wait div{display:flex;gap:12px}
+#wait img{width:62px;height:auto;border-radius:6px;animation:hop 1.2s ease-in-out infinite}
+#wait img:nth-child(2){animation-delay:.15s}#wait img:nth-child(3){animation-delay:.3s}
+#wait a{color:#2c2732;visibility:hidden}
+#wait.slow a{visibility:visible}
+@keyframes hop{0%,50%,100%{transform:none}25%{transform:translateY(-16px)}}
+@media (prefers-reduced-motion:reduce){#wait img{animation:none}}
+@media (prefers-color-scheme:dark){html,body{background:#2b242e}#wait{background:linear-gradient(#352c38,#2b242e 50%,#241e27)}#wait a{color:#f5eee4}}
+</style>
+<script>
+// 在官網選過語言的人，試玩也用那個語言
+try{const s=localStorage.getItem('nf-lang');if(s)localStorage.setItem('flutter.language',JSON.stringify({"zh":"zh_TW","zh-hans":"zh_Hans"}[s]??s))}catch{}
+// 第一格畫好後再多等一下，中文字型才來得及到；太久沒好就給一條退路
+addEventListener('flutter-first-frame',()=>setTimeout(()=>{const w=document.getElementById('wait');w.style.opacity=0;setTimeout(()=>w.remove(),300)},600));
+setTimeout(()=>document.getElementById('wait')?.classList.add('slow'),15000);
+</script>
+</head>
+<body>
+<div id="wait"><div><img src="/assets/numfusion/img/card1.svg" alt="" width="80" height="112"><img src="/assets/numfusion/img/card2.svg" alt="" width="80" height="112"><img src="/assets/numfusion/img/card3.svg" alt="" width="80" height="112"></div><a href="/numfusion">NumFusion →</a></div>
+<noscript><a href="/numfusion">NumFusion</a></noscript>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
