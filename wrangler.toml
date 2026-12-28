@@ -1,0 +1,9 @@
+# Cloudflare Pages 設定。網站是純靜態檔案，只有 functions/ 裡的試玩人數紀錄用到資料庫
+name = "sheepbeansgames-github-io"
+pages_build_output_dir = "."
+compatibility_date = "2026-04-16"
+
+[[d1_databases]]
+binding = "PLAYS"
+database_name = "numfusion-plays"
+database_id = "8838af5a-db06-4c6c-9f1a-460e4166da9a"
