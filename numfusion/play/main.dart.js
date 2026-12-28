@@ -159244,7 +159244,7 @@ if(m==null)m=j
 else{k=r.rx
 m=m.b4(k==null?r.k3:k)}k=t.p
 m=A.b([A.av(A.b([n,B.hY,A.bg(A.ai(A.b([l,B.dw,A.u(this.d,j,j,j,j,j,m,j,j,j)],k),B.a2,B.j,B.n,0),1,j)],k),B.l,B.j,B.n,0,j)],k)
-if(q!==B.aD)B.b.L(m,A.b([B.oR,new A.YX(i.glU(),"https://apps.apple.com/app/id6756245734",B.aHY,j)],k))
+if(q!==B.aD)B.b.L(m,A.b([B.oR,new A.YX(i.glU(),"https://apps.apple.com/app/id6756245734?pt=128355679&ct=play&mt=8",B.aHY,j)],k))
 if(p!==B.ad)B.b.L(m,A.b([B.fW,new A.YX(i.glV(),"https://play.google.com/store/apps/details?id=com.sheepbeansgames.numfusion&referrer=utm_source%3Dsheepbeansgames.cc%26utm_medium%3Dwebsite%26utm_campaign%3Dplay",B.aHZ,j)],k))
 return A.a2A(new A.aD(B.iB,A.ai(m,B.an,B.j,B.n,0),j),j,o,B.ab)}}
 A.YX.prototype={
