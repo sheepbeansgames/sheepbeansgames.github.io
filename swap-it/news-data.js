@@ -36,6 +36,14 @@ const newsData = {
                     {
                         q: "換了卻忘記按完成，可以補記嗎？",
                         a: "可以。按週期提醒、沒用「新地方」分開記的物品，打開物品頁的「使用紀錄」，按右上角的「＋」，選「補記更換」，把「完成日」改成實際換的那一天。下次該換的日子會重新算，備品數量不會變。"
+                    },
+                    {
+                        q: "東西沒用完就丟了，要怎麼記？",
+                        a: "只有一份在用的物品，打開物品頁點「丟棄」，會記成丟棄，不會算成換新。手上還有備品時，可以選「丟掉後開一份新的」直接接著用；選「只丟棄」的話，物品會變成「尚未開始使用」，備品不會變。"
+                    },
+                    {
+                        q: "先買起來放著，還沒要用，怎麼記？",
+                        a: "手動新增物品時打開「先記錄，暫不計算」，就不會開始算天數。知道哪天要用，再選「預計開始日」，到那天會自動開始。沒選日期的話，要用時到物品頁按「開始使用」。"
                     }
                 ]
             },
@@ -88,6 +96,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-29",
+                tag: "新版本",
+                version: "2.10.0",
+                platforms: ["ios", "android"],
+                title: "📅 2.10.0：操作更順手，使用說明也更好找",
+                content: "這次把操作調得更順手，使用說明也照情境整理，更快找到答案。<br><br>新功能<br>・東西沒用完就丟了：可以記成丟棄，不會算成換新。<br>・想知道之後要換什麼：點物況頁的日曆，照月份看。<br>・先買起來放著：設好預計開始日，到那天自動開始算。<br>・同樣東西在不同店買過：有記價格，補貨時就看得到哪家最便宜。<br>・備品想換到別的物品：直接移過去，兩邊都會留紀錄。<br><br>優化<br>・使用說明：可以直接搜尋，也能打開範例試用。<br>・同一樣東西放兩個地方：可以只延後其中一個，其他照常提醒。<br>・物品圖片：可以自己裁切，每種規格也能放自己的圖。<br>・同步更穩定。"
+            },
             {
                 date: "2026-12-23",
                 tag: "新版本",
@@ -239,6 +255,14 @@ const newsData = {
                 statusCode: "done",
                 status: "已完成",
                 items: [
+                    "2.10.0：東西沒用完就丟了，可以記成丟棄，不會算成換新。",
+                    "2.10.0：點物況頁的日曆，照月份看之後要換什麼。",
+                    "2.10.0：先買起來放著的，可以設預計開始日，到那天自動開始算。",
+                    "2.10.0：同樣東西在不同店買過、有記價格，補貨時看得到哪家最便宜。",
+                    "2.10.0：備品可以移到別的物品，兩邊都會留紀錄。",
+                    "2.10.0：使用說明可以搜尋，也能打開範例試用。",
+                    "2.10.0：同一樣東西放兩個地方，可以只延後其中一個。",
+                    "2.10.0：物品圖片可以自己裁切，每種規格也能放自己的圖。",
                     "2.9.0：多台裝置同時修改或離線後再連線，資料更不容易漏掉。",
                     "2.8.0：購物清單可以顯示價格和總額，小工具也看得到。",
                     "2.8.0：延後時可以寫原因，卡片、詳細頁和通知都會帶出來。",
@@ -299,7 +323,7 @@ const newsData = {
                     },
                     {
                         q: "How do I track multiples of the same item?",
-                        a: "Under “Spare count,” enter how many you haven't started using. The one in use isn't included. Set a “Safe spare count,” and the app will remind you to restock when you fall below it. If you use several at the same time (say, one bottle of detergent in the bathroom and another on the balcony), tap “New place” on the item page so each one tracks its own status and expiry."
+                        a: "Under “Spares,” enter how many you haven't started using. The one in use isn't included. Fill in “Keep at least,” and the app will remind you to restock when you fall below that number. If you use several at the same time (say, one bottle of detergent in the bathroom and another on the balcony), tap “New place” on the item page so each one tracks its own status and expiry."
                     },
                     {
                         q: "How do I add the home screen widget?",
@@ -307,15 +331,15 @@ const newsData = {
                     },
                     {
                         q: "I finished this pack, but I'm not ready to open the next one. How do I log that?",
-                        a: "If you track one pack at a time and use cycle reminders or just keep a record, choose “Finish only” when you're done. Your next pack stays in stock. Tap “Start using” when you actually open it."
+                        a: "If you track one pack at a time and use cycle reminders or just keep a record, choose “Just mark done” when you finish it. Your next pack stays in stock. Tap “Start using” when you actually open it."
                     },
                     {
                         q: "There's still some laundry detergent left. How do I log a 100 mL top-up?",
-                        a: "Open the detergent's item page, tap “Refill / Renew,” choose “Refill,” and enter the 100 mL you added. It comes out of your spares, so restock first if you have none. If you have several batches in stock, you can choose which one to use first."
+                        a: "Open the detergent's item page, tap “Top up / Start new,” choose “Top up,” and enter the 100 mL you added. It comes out of your spares, so restock first if you have none. If you have several batches in stock, you can choose which one to use first."
                     },
                     {
                         q: "I keep a bottle of lutein at home and another at work. Can I track them at different rates?",
-                        a: "On the item page, tap “Set auto-deduct,” choose “Auto-deduct,” and enter your pace at home, such as 2 capsules every 7 days. Then tap “New place” to add the bottle at work. Switch to that place, tap the line that shows the auto-deduct pace, choose “Set separately here,” and change it to 5 capsules every 7 days."
+                        a: "On the item page, tap “Set automatic use,” choose “Go down automatically,” and enter your pace at home, such as 2 capsules every 7 days. Then tap “New place” to add the bottle at work. Switch to that place, tap the line that starts with “Goes down,” choose “Set it just for this place,” and change it to 5 capsules every 7 days."
                     },
                     {
                         q: "Do I have to pick a category every time I add a household item?",
@@ -323,7 +347,15 @@ const newsData = {
                     },
                     {
                         q: "I replaced something but forgot to log it. Can I add it later?",
-                        a: "Yes. This works for items with cycle reminders and only one in use. Open “Usage records” on the item page, tap “+” in the top right, choose “Backfill replacement,” and set “Completion date” to the day you actually replaced it. The next due date is recalculated, and your spare count stays the same."
+                        a: "Yes. This works for items with cycle reminders and only one in use. Open “History” on the item page, tap “+” in the top right, choose “Add a past replacement,” and set “Finished on” to the day you actually replaced it. The next due date is recalculated, and your spare count stays the same."
+                    },
+                    {
+                        q: "I threw something out before it ran out. How do I log that?",
+                        a: "For an item with only one in use, tap “Discard” on the item page. It's logged as discarded and won't count as a replacement. If you have spares, choose “Discard and open a new one” to keep going with the next one. If you choose “Just discard,” the item changes to “Not in use yet” and your spares stay the same."
+                    },
+                    {
+                        q: "I bought something but I'm not using it yet. How do I log it?",
+                        a: "When you add the item manually, turn on “Just save it for now, don’t start counting.” If you know when you'll start, pick a “Planned start date,” and it starts automatically that day. If you don't pick a date, tap “Start using” on the item page when you're ready."
                     }
                 ]
             },
@@ -336,7 +368,7 @@ const newsData = {
                     },
                     {
                         q: "Why can't I find sign-in or sync?",
-                        a: "The free plan and Lite don't include cloud sync. Items in your personal spaces are saved only on this phone, so sign-in and sync don't appear in Settings. On Plus and Pro, go to “Account & plan” in Settings, sign in with Apple or Google, and choose “Turn on auto sync” when asked. You can change this later with the switch next to “Sync status.” Lite and above can also move data to a new phone with “Export & import data.” You do not need a paid plan to join a family someone else created. Creating a family requires Pro or Plus with the annual family add-on."
+                        a: "The free plan and Lite don't include cloud sync. Items in your personal spaces are saved only on this phone, so sign-in and sync don't appear in Settings. On Plus and Pro, go to “Account & plan” in Settings, sign in with Apple or Google, and choose “Turn on auto sync” when asked. You can change this later with the switch next to “Sync status.” Lite and above can also move data to a new phone with “Export and import data.” You do not need a paid plan to join a family someone else created. Creating a family requires Pro or Plus with the annual family add-on."
                     },
                     {
                         q: "Can we keep track together as a family?",
@@ -353,7 +385,7 @@ const newsData = {
                 questions: [
                     {
                         q: "I'm not getting reminder notifications — what should I check?",
-                        a: "First, make sure notifications are turned on for Swap It. in your phone's system settings. Then open “Settings → Notifications” in the app and check whether reminders are on and what time they arrive. For items tracked by remaining amount, turning on “Mute reminders” on the item page stops both running-low and out-of-spares alerts. On the free plan or Lite, reminders in personal spaces also pause while you have more items than your plan allows. If all of that looks right, check whether battery saver is restricting the app in the background."
+                        a: "First, make sure notifications are turned on for Swap It. in your phone's system settings. Then open “Settings → Notifications” in the app and check whether reminders are on and what time they arrive. For items tracked by remaining amount, the “Turn off reminders” switch on the item page stops both running-low and out-of-spares alerts. On the free plan or Lite, reminders in personal spaces also pause while you have more items than your plan allows. If all of that looks right, check whether battery saver is restricting the app in the background."
                     }
                 ]
             },
@@ -376,6 +408,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-29",
+                tag: "New Version",
+                version: "2.10.0",
+                platforms: ["ios", "android"],
+                title: "📅 2.10.0: Easier to use, with help that's easier to find",
+                content: "Swap It. is easier to use, and help is organized by what you want to do, so answers are quicker to find.<br><br>New<br>・Threw something out before it ran out: log it as discarded, and it won't count as a replacement.<br>・Want to know what's due later: tap the calendar on Status to see it by month.<br>・Bought it but not using it yet: set a planned start date, and it starts automatically that day.<br>・Bought the same thing at different stores: if you logged prices, you'll see the cheapest store when you restock.<br>・Want to move spares to another item: move them over, and both items keep a record.<br><br>Improvements<br>・How it works: search for answers, or try things out in an example.<br>・Same item in two places: snooze just one and still get reminders for the other.<br>・Item photos: crop them yourself, and give each size its own photo.<br>・More reliable sync."
+            },
             {
                 date: "2026-12-23",
                 tag: "New Version",
@@ -527,6 +567,14 @@ const newsData = {
                 statusCode: "done",
                 status: "Done",
                 items: [
+                    "2.10.0: Threw something out before it ran out? Log it as discarded, and it won't count as a replacement.",
+                    "2.10.0: Tap the calendar on Status to see what's due later, by month.",
+                    "2.10.0: Set a planned start date for things you're not using yet, and they start automatically that day.",
+                    "2.10.0: Log prices from different stores, and you'll see the cheapest one when you restock.",
+                    "2.10.0: Move spares to another item, and both items keep a record.",
+                    "2.10.0: Search “How it works” for answers, or try things out in an example.",
+                    "2.10.0: Same item in two places? Snooze just one of them.",
+                    "2.10.0: Crop item photos yourself, and give each size its own photo.",
                     "2.9.0: Changes are less likely to go missing when you edit on multiple devices or reconnect after being offline.",
                     "2.8.0: Show prices and totals on your shopping list and widget.",
                     "2.8.0: Note why you snoozed, and the reason shows on cards, details, and notifications.",
@@ -587,7 +635,7 @@ const newsData = {
                     },
                     {
                         q: "同じものを複数ストックしている場合はどう記録する？",
-                        a: "まだ使っていない分の数を「ストック数」に入れるだけでOKです。使用中の分は含めません。「安全なストック数」を設定しておくと、ストックがその数を下回ったときに補充をお知らせします。複数を同時に使う場合（例：洗剤を浴室とベランダに1本ずつ）は、詳細画面で「別の場所」をタップすると、それぞれの状態と期限を個別に記録できます。"
+                        a: "まだ使っていない分の数を「ストックの数」に入れるだけでOKです。使用中の分は含めません。「安全在庫」を設定しておくと、ストックがその数を下回ったときに補充をお知らせします。複数を同時に使う場合（例：洗剤を浴室とベランダに1本ずつ）は、詳細画面で「別の場所」をタップすると、それぞれの状態と期限を個別に記録できます。"
                     },
                     {
                         q: "ホーム画面ウィジェットの追加方法は？",
@@ -595,15 +643,15 @@ const newsData = {
                     },
                     {
                         q: "1袋使い切ったけど、次の袋はまだ開けたくない。どう記録する？",
-                        a: "1つずつ使うアイテムで、交換サイクルを設定している場合や記録だけをしている場合は、使い切ったときに「完了のみ」を選べます。次の袋はストックに残るので、実際に開けたときに「使用開始」をタップしてください。"
+                        a: "1つずつ使うアイテムで、交換サイクルを設定している場合や記録だけをしている場合は、使い切ったときに「完了だけ」を選べます。次の袋はストックに残るので、実際に開けたときに「使い始める」をタップしてください。"
                     },
                     {
                         q: "洗濯洗剤がまだ残っていて、100 mLだけ足したときはどう記録する？",
-                        a: "洗濯洗剤の詳細画面を開き、「補充／交換」をタップして「補充」を選び、今回足した100 mLを入力します。この分はストックから減るので、ストックがないときは先に追加してください。ストックが複数のロットに分かれている場合は、どのロットから先に使うかも選べます。"
+                        a: "洗濯洗剤の詳細画面を開き、「つぎ足す／新しくする」をタップして「つぎ足す」を選び、今回足した100 mLを入力します。この分はストックから減るので、ストックがないときは先に追加してください。ストックが複数のロットに分かれている場合は、どのロットから先に使うかも選べます。"
                     },
                     {
                         q: "自宅と職場にルテインを1本ずつ置いていて、減るペースが違うときはどう記録する？",
-                        a: "まず詳細画面で「自動差し引きを設定」をタップし、「自動差し引き」を選んで、自宅のペース（例：7日ごとに2粒）を入力します。次に「別の場所」をタップして、職場の1本を追加します。職場に切り替えたら、自動差し引きのペースが書かれた行をタップし、「ここだけ別に設定」を選んで7日ごとに5粒に変えます。"
+                        a: "まず詳細画面で「自動で減らす設定」をタップし、「自動で減らす」を選んで、自宅のペース（例：7日ごとに2粒）を入力します。次に「別の場所」をタップして、職場の1本を追加します。職場に切り替えたら、自動で減るペースが書かれた行をタップし、「ここだけ別に設定」を選んで7日ごとに5粒に変えます。"
                     },
                     {
                         q: "日用品を追加するたびに、カテゴリを選び直す必要はある？",
@@ -611,7 +659,15 @@ const newsData = {
                     },
                     {
                         q: "交換したのに記録し忘れました。後から記録できますか？",
-                        a: "できます。交換サイクルを設定していて、1つずつ使うアイテムが対象です。詳細画面の「使用記録」を開き、右上の「＋」から「交換を後から記録」を選んで、「完了日」を実際に交換した日に変えます。次の交換日は計算し直され、ストック数は変わりません。"
+                        a: "できます。交換サイクルを設定していて、1つずつ使うアイテムが対象です。詳細画面の「使用記録」を開き、右上の「＋」から「交換をあとから記録」を選んで、「完了日」を実際に交換した日に変えます。次の交換日は計算し直され、ストックの数は変わりません。"
+                    },
+                    {
+                        q: "使い切る前に捨てたときは、どう記録する？",
+                        a: "使用中が1つだけのアイテムなら、詳細画面で「捨てる」をタップすると、廃棄として記録され、交換には数えません。ストックがあるときは「捨てて、新しいものを使う」を選ぶと、そのまま次を使い始められます。「捨てるだけ」を選ぶと、アイテムは「まだ使っていない」に変わり、ストックの数は変わりません。"
+                    },
+                    {
+                        q: "買ったけれど、まだ使わないものはどう記録する？",
+                        a: "アイテムを手動で追加するときに「登録だけして、まだ数えない」をオンにすると、日数は数えません。使い始める日が決まっている場合は、「使用開始予定日」を選んでおくと、その日に自動で始まります。決まっていなければ、使うときに詳細画面で「使い始める」をタップしてください。"
                     }
                 ]
             },
@@ -624,7 +680,7 @@ const newsData = {
                     },
                     {
                         q: "ログインや同期の項目が見つかりません",
-                        a: "無料版とLiteにはクラウド同期がなく、個人のデータはこの端末だけに保存されるため、設定にログインや同期は表示されません。PlusとProは、設定の「アカウントとプラン」でAppleまたはGoogleアカウントにログインし、確認が出たら「自動同期をオンにする」を選びます。あとから「同期の状態」の横のスイッチで切り替えられます。Lite以上は「データのエクスポートとインポート」で新しい端末へデータを移せます。他の人が作った家族への参加に有料プランは不要です。家族の作成にはPro、または年払いの家族追加を購入したPlusが必要です。"
+                        a: "無料版とLiteにはクラウド同期がなく、個人のデータはこの端末だけに保存されるため、設定にログインや同期は表示されません。PlusとProは、設定の「アカウントとプラン」でAppleまたはGoogleアカウントにログインし、確認が出たら「自動同期をオンにする」を選びます。あとから「同期の状態」の横のスイッチで切り替えられます。Lite以上は「データの書き出しと読み込み」で新しい端末へデータを移せます。他の人が作った家族への参加に有料プランは不要です。家族の作成にはPro、または年払いの家族追加を購入したPlusが必要です。"
                     },
                     {
                         q: "家族で一緒に記録できますか？",
@@ -664,6 +720,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-29",
+                tag: "新バージョン",
+                version: "2.10.0",
+                platforms: ["ios", "android"],
+                title: "📅 2.10.0：もっと使いやすく、使い方も探しやすくなりました",
+                content: "もっと使いやすくなりました。使い方もやりたいこと別に整理し、答えが早く見つかります。<br><br>新機能<br>・使い切る前に捨てたとき：廃棄として記録でき、交換には数えません。<br>・この先の交換予定を知りたいとき：状況画面のカレンダーから、月ごとに確認できます。<br>・買ったけれど、まだ使わないとき：使用開始予定日を決めておけば、その日から自動で計算が始まります。<br>・同じものを別のお店でも買ったとき：価格を記録しておけば、補充のときに最安のお店がわかります。<br>・ストックを別のアイテムへ移したいとき：そのまま移せて、両方に記録が残ります。<br><br>改善<br>・使い方：検索できて、サンプルで試すこともできます。<br>・同じものを2か所に置いているとき：1か所だけスヌーズでき、もう1か所は通常どおりお知らせします。<br>・アイテムの画像：自分でトリミングでき、サイズ・種類ごとに画像を設定できます。<br>・同期がより安定しました。"
+            },
             {
                 date: "2026-12-23",
                 tag: "新バージョン",
@@ -815,6 +879,14 @@ const newsData = {
                 statusCode: "done",
                 status: "完了",
                 items: [
+                    "2.10.0: 使い切る前に捨てたものは、廃棄として記録でき、交換には数えません。",
+                    "2.10.0: 状況画面のカレンダーから、この先の交換予定を月ごとに確認できます。",
+                    "2.10.0: まだ使わないものは、使用開始予定日を決めておけばその日から自動で計算が始まります。",
+                    "2.10.0: 別々のお店で買った価格を記録しておけば、補充のときに最安のお店がわかります。",
+                    "2.10.0: ストックを別のアイテムへ移せて、両方に記録が残ります。",
+                    "2.10.0: 使い方を検索でき、サンプルで試すこともできます。",
+                    "2.10.0: 同じものを2か所に置いていても、1か所だけスヌーズできます。",
+                    "2.10.0: アイテムの画像を自分でトリミングでき、サイズ・種類ごとに画像を設定できます。",
                     "2.9.0: 複数の端末で同時に編集しても、オフラインから再接続しても、データが抜け落ちにくくなりました。",
                     "2.8.0: 買い物リストとウィジェットに価格と合計を表示できます。",
                     "2.8.0: スヌーズの理由を残すと、カード・詳細画面・通知に表示されます。",
@@ -875,7 +947,7 @@ const newsData = {
                     },
                     {
                         q: "같은 물건을 여러 개 쟁여두면 어떻게 기록하나요?",
-                        a: "아직 쓰지 않은 수량을 ‘여분 수량’에 입력하면 돼요. 지금 쓰고 있는 것은 포함하지 않아요. ‘안전 여분 수량’을 설정해 두면 여분이 그 수치 아래로 내려갈 때 보충 알림을 받을 수 있어요. 여러 개를 동시에 사용하는 경우(예: 세제를 욕실과 베란다에 한 통씩), 상세 화면에서 ‘새 장소’를 누르면 각각의 상태와 기한을 따로 기록할 수 있어요."
+                        a: "아직 쓰지 않은 수량을 ‘여분 수량’에 입력하면 돼요. 지금 쓰고 있는 것은 포함하지 않아요. ‘안전 재고’를 설정해 두면 여분이 그 수치 아래로 내려갈 때 보충 알림을 받을 수 있어요. 여러 개를 동시에 사용하는 경우(예: 세제를 욕실과 베란다에 한 통씩), 상세 화면에서 ‘새 장소’를 누르면 각각의 상태와 기한을 따로 기록할 수 있어요."
                     },
                     {
                         q: "홈 화면 위젯은 어떻게 추가하나요?",
@@ -883,15 +955,15 @@ const newsData = {
                     },
                     {
                         q: "한 팩을 다 썼는데 다음 팩은 아직 뜯고 싶지 않아요. 어떻게 기록하나요?",
-                        a: "한 번에 하나씩 쓰는 물품을 주기에 맞춰 알림 받거나 기록만 하는 경우, 다 썼을 때 ‘완료만 하기’를 선택할 수 있어요. 다음 팩은 재고에 남으니 실제로 뜯을 때 ‘사용 시작’을 누르세요."
+                        a: "한 번에 하나씩 쓰는 물품을 주기에 맞춰 알림 받거나 기록만 하는 경우, 다 썼을 때 ‘완료만’을 선택할 수 있어요. 다음 팩은 재고에 남으니 실제로 뜯을 때 ‘사용 시작’을 누르세요."
                     },
                     {
                         q: "세탁 세제가 아직 남아서 100 mL만 채웠어요. 어떻게 기록하나요?",
-                        a: "세탁 세제 상세 화면에서 ‘보충／교체’를 누르고 ‘보충’을 선택한 뒤 이번에 채운 양인 100 mL를 입력하세요. 이 양만큼 여분에서 빠지므로, 여분이 없으면 먼저 재고를 추가해 주세요. 재고가 여러 묶음으로 나뉘어 있으면 어느 묶음에서 먼저 꺼낼지도 선택할 수 있어요."
+                        a: "세탁 세제 상세 화면에서 ‘채우기 / 새것으로’를 누르고 ‘더 채우기’를 선택한 뒤 이번에 채운 양인 100 mL를 입력하세요. 이 양만큼 여분에서 빠지므로, 여분이 없으면 먼저 재고를 추가해 주세요. 재고가 여러 묶음으로 나뉘어 있으면 어느 묶음에서 먼저 꺼낼지도 선택할 수 있어요."
                     },
                     {
                         q: "집과 회사에 루테인을 한 통씩 두고 먹는 속도가 다른데, 어떻게 기록하나요?",
-                        a: "먼저 상세 화면에서 ‘자동 차감 설정’을 누르고 ‘자동 차감’을 선택해 집에서 먹는 속도(예: 7일마다 2알)를 입력하세요. 그다음 ‘새 장소’를 눌러 회사에 둔 통을 추가하세요. 회사로 전환한 뒤 자동 차감 속도가 적힌 줄을 누르고 ‘여기만 따로 설정’을 선택해 7일마다 5알로 바꾸면 돼요."
+                        a: "먼저 상세 화면에서 ‘자동으로 줄이기 설정’을 누르고 ‘자동으로 줄이기’를 선택해 집에서 먹는 속도(예: 7일마다 2알)를 입력하세요. 그다음 ‘새 장소’를 눌러 회사에 둔 통을 추가하세요. 회사로 전환한 뒤 자동으로 줄어드는 속도가 적힌 줄을 누르고 ‘여기만 따로 설정’을 선택해 7일마다 5알로 바꾸면 돼요."
                     },
                     {
                         q: "생활용품을 추가할 때마다 카테고리를 다시 골라야 하나요?",
@@ -899,7 +971,15 @@ const newsData = {
                     },
                     {
                         q: "교체했는데 기록하는 걸 깜빡했어요. 나중에 기록할 수 있나요?",
-                        a: "가능해요. 주기에 맞춰 알림을 받고 한 번에 하나씩 쓰는 물품에서 할 수 있어요. 상세 화면의 ‘사용 기록’을 열고 오른쪽 위 ‘＋’를 누른 뒤 ‘교체 소급 기록’을 선택해 ‘완료일’을 실제로 교체한 날로 바꾸세요. 다음 교체일은 다시 계산되고 여분 수량은 바뀌지 않아요."
+                        a: "가능해요. 주기에 맞춰 알림을 받고 한 번에 하나씩 쓰는 물품에서 할 수 있어요. 상세 화면의 ‘사용 기록’을 열고 오른쪽 위 ‘＋’를 누른 뒤 ‘지난 교체 추가’를 선택해 ‘완료일’을 실제로 교체한 날로 바꾸세요. 다음 교체일은 다시 계산되고 여분 수량은 바뀌지 않아요."
+                    },
+                    {
+                        q: "다 쓰기 전에 버렸을 때는 어떻게 기록하나요?",
+                        a: "한 번에 하나씩 쓰는 물품이라면 상세 화면에서 ‘버리기’를 누르세요. 버림으로 기록되고 교체로 세지 않아요. 여분이 있으면 ‘버리고 새것 쓰기’를 선택해 바로 이어서 쓸 수 있어요. ‘버리기만 하기’를 선택하면 물품이 ‘아직 안 씀’으로 바뀌고 여분은 그대로예요."
+                    },
+                    {
+                        q: "사 두고 아직 안 쓰는 물건은 어떻게 기록하나요?",
+                        a: "물품을 직접 추가할 때 ‘등록만 하고 아직 세지 않기’를 켜면 날짜를 세지 않아요. 언제부터 쓸지 정했다면 ‘사용 시작 예정일’을 고르세요. 그날 자동으로 시작돼요. 날짜를 고르지 않았다면 쓸 때 상세 화면에서 ‘사용 시작’을 누르면 돼요."
                     }
                 ]
             },
@@ -912,7 +992,7 @@ const newsData = {
                     },
                     {
                         q: "로그인이나 동기화 메뉴가 보이지 않아요",
-                        a: "무료 버전과 Lite에는 클라우드 동기화가 없고 개인 데이터는 이 휴대폰에만 저장되므로, 설정에 로그인과 동기화가 나타나지 않습니다. Plus와 Pro는 설정의 ‘계정 및 요금제’에서 Apple 또는 Google 계정으로 로그인한 뒤, 안내가 나오면 ‘자동 동기화 켜기’를 선택하세요. 나중에 ‘동기화 상태’ 옆 스위치로 바꿀 수 있습니다. Lite 이상은 ‘데이터 내보내기와 가져오기’로 새 휴대폰에 데이터를 옮길 수 있습니다. 다른 사람이 만든 가족에 참여하는 데 유료 요금제는 필요하지 않습니다. 가족을 만들려면 Pro 또는 연간 가족 추가 기능을 구매한 Plus가 필요합니다."
+                        a: "무료 버전과 Lite에는 클라우드 동기화가 없고 개인 데이터는 이 휴대폰에만 저장되므로, 설정에 로그인과 동기화가 나타나지 않습니다. Plus와 Pro는 설정의 ‘계정과 요금제’에서 Apple 또는 Google 계정으로 로그인한 뒤, 안내가 나오면 ‘자동 동기화 켜기’를 선택하세요. 나중에 ‘동기화 상태’ 옆 스위치로 바꿀 수 있습니다. Lite 이상은 ‘데이터 내보내기와 가져오기’로 새 휴대폰에 데이터를 옮길 수 있습니다. 다른 사람이 만든 가족에 참여하는 데 유료 요금제는 필요하지 않습니다. 가족을 만들려면 Pro 또는 연간 가족 추가 기능을 구매한 Plus가 필요합니다."
                     },
                     {
                         q: "가족이 함께 기록할 수 있나요?",
@@ -952,6 +1032,14 @@ const newsData = {
             }
         ],
         announcements: [
+            {
+                date: "2026-12-29",
+                tag: "새 버전",
+                version: "2.10.0",
+                platforms: ["ios", "android"],
+                title: "📅 2.10.0: 더 편하게 쓰고, 사용 방법도 더 찾기 쉬워요",
+                content: "더 편하게 쓸 수 있어요. 사용 방법도 하고 싶은 일별로 정리해 답을 더 빨리 찾을 수 있어요.<br><br>새 기능<br>・다 쓰기 전에 버렸을 때: 버림으로 기록할 수 있고, 교체로 세지 않아요.<br>・앞으로 교체할 물건이 궁금할 때: 현황 화면의 달력을 누르면 월별로 볼 수 있어요.<br>・사 두고 아직 안 쓸 때: 사용 시작 예정일을 정해 두면 그날부터 자동으로 계산해요.<br>・같은 물건을 여러 가게에서 샀을 때: 가격을 기록해 두면 보충할 때 가장 싼 곳을 볼 수 있어요.<br>・여분을 다른 물품으로 옮기고 싶을 때: 바로 옮길 수 있고, 양쪽에 기록이 남아요.<br><br>개선<br>・사용 방법: 검색할 수 있고, 예시로 직접 해 볼 수도 있어요.<br>・같은 물건을 두 곳에 둘 때: 한 곳만 미룰 수 있고, 다른 곳은 그대로 알려드려요.<br>・물품 이미지: 직접 자를 수 있고, 규격마다 이미지를 넣을 수 있어요.<br>・동기화가 더 안정적이에요."
+            },
             {
                 date: "2026-12-23",
                 tag: "새 버전",
@@ -1103,6 +1191,14 @@ const newsData = {
                 statusCode: "done",
                 status: "완료",
                 items: [
+                    "2.10.0: 다 쓰기 전에 버린 물건은 버림으로 기록할 수 있고, 교체로 세지 않아요.",
+                    "2.10.0: 현황 화면의 달력에서 앞으로 교체할 물건을 월별로 볼 수 있어요.",
+                    "2.10.0: 아직 안 쓰는 물건은 사용 시작 예정일을 정해 두면 그날부터 자동으로 계산해요.",
+                    "2.10.0: 여러 가게에서 산 가격을 기록해 두면 보충할 때 가장 싼 곳을 볼 수 있어요.",
+                    "2.10.0: 여분을 다른 물품으로 옮길 수 있고, 양쪽에 기록이 남아요.",
+                    "2.10.0: 사용 방법을 검색할 수 있고, 예시로 직접 해 볼 수도 있어요.",
+                    "2.10.0: 같은 물건을 두 곳에 두어도 한 곳만 미룰 수 있어요.",
+                    "2.10.0: 물품 이미지를 직접 자를 수 있고, 규격마다 이미지를 넣을 수 있어요.",
                     "2.9.0: 여러 기기에서 동시에 수정하거나 오프라인 후 다시 연결해도 데이터가 빠지지 않도록 개선했어요.",
                     "2.8.0: 쇼핑 목록과 위젯에 가격과 합계를 표시할 수 있어요.",
                     "2.8.0: 미루는 이유를 남기면 카드, 상세 화면, 알림에 함께 표시돼요.",
