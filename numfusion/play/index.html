@@ -36,8 +36,10 @@ html,body{height:100%;margin:0;background:#dfc9bd}
 <script>
 // 在官網選過語言的人，試玩也用那個語言
 try{const s=localStorage.getItem('nf-lang');if(s)localStorage.setItem('flutter.language',JSON.stringify({"zh":"zh_TW","zh-hans":"zh_Hans"}[s]??s))}catch{}
-// 第一格畫好後再多等一下，中文字型才來得及到；太久沒好就給一條退路
-addEventListener('flutter-first-frame',()=>setTimeout(()=>{const w=document.getElementById('wait');w.style.opacity=0;setTimeout(()=>w.remove(),300)},600));
+// 遊戲說準備好了才收掉（它會先在底下把合併動畫跑一次，中文字型也趁這時候到）；沒等到通知也不能一直蓋著
+const show=()=>{const w=document.getElementById('wait');if(!w)return;w.style.opacity=0;setTimeout(()=>w.remove(),300)};
+addEventListener('nf-ready',show);
+addEventListener('flutter-first-frame',()=>setTimeout(show,4000));
 setTimeout(()=>document.getElementById('wait')?.classList.add('slow'),15000);
 </script>
 </head>
