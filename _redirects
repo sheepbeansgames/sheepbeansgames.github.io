@@ -5,6 +5,9 @@
 # 打開 App 某一頁的網址；在瀏覽器打開的人（沒裝 App、還沒更新）看官網對應的地方
 /numfusion/home /numfusion 302
 /numfusion/contest /numfusion#contest 302
+# 舊的一組，填在商店活動裡；要排在下面的 /puzzle/* 前面，不然會顯示成朋友分享的題目
+/puzzle/home /numfusion 302
+/puzzle/contest /numfusion#contest 302
 
 # App 分享解謎的連結 /puzzle/<題目代碼> 都給 puzzle-share.html，網址不變。
 # 目的地不能放在 /puzzle/ 底下，會被當成無限迴圈忽略，整頁變成 404，LINE 也抓不到預覽圖。
